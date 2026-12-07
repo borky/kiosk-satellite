@@ -5499,7 +5499,7 @@
       ]
     }
   },
-  "fleetKiosksFindEachOtherThroughItTurnOnRemote": "Chioșcurile se găsesc între ele prin aceasta. Activați Gestionare la distanță și Găsiți alte chioșcuri în secțiunea Dispozitiv, apoi reveniți.",
+  "fleetKiosksFindEachOtherThroughItTurnOnRemote": "Chioșcurile se găsesc între ele prin aceasta. Activați „Gestionare la distanță” și „Găsiți alte chioșcuri” în secțiunea Dispozitiv, apoi reveniți.",
   "@fleetKiosksFindEachOtherThroughItTurnOnRemote": {
     "context": "Settings > Fleet Management",
     "description": "Visible label, help or status in this section.",
@@ -5512,7 +5512,7 @@
       ]
     }
   },
-  "fleetLeadThisFleet": "Conduceți această flotă",
+  "fleetLeadThisFleet": "Conducerea acestei flote",
   "@fleetLeadThisFleet": {
     "context": "Settings > Fleet Management",
     "description": "Visible label, help or status in this section.",
@@ -5603,7 +5603,7 @@
       ]
     }
   },
-  "fleetFleetManagementDocumentation": "documentația Gestionarea flotei",
+  "fleetFleetManagementDocumentation": "documentația despre gestionarea flotei",
   "@fleetFleetManagementDocumentation": {
     "context": "Settings > Fleet Management",
     "description": "Visible label, help or status in this section.",
@@ -6236,7 +6236,7 @@
       ]
     }
   },
-  "fleetNoneTravel": "Niciunele nu se transmit",
+  "fleetNoneTravel": "Nu se transmite niciuna",
   "@fleetNoneTravel": {
     "context": "Settings > Fleet Management > Profiles > a profile",
     "description": "Visible label, help or status in this section.",
@@ -7067,7 +7067,7 @@
       ]
     }
   },
-  "fleetErrorLeadThisFleetIsOff": "Conduceți această flotă este dezactivat",
+  "fleetErrorLeadThisFleetIsOff": "Conducerea acestei flote este dezactivată",
   "@fleetErrorLeadThisFleetIsOff": {
     "context": "Settings > Fleet Management > command result or follower status",
     "description": "Reason a fleet action failed or a kiosk update was skipped.",
@@ -7080,7 +7080,7 @@
       ]
     }
   },
-  "fleetErrorTheRemoteAdminAndFindOtherKiosksMustBeOn": "Administrarea la distanță și Găsiți alte chioșcuri trebuie să fie activate",
+  "fleetErrorTheRemoteAdminAndFindOtherKiosksMustBeOn": "Administrarea la distanță și „Găsiți alte chioșcuri” trebuie să fie activate",
   "@fleetErrorTheRemoteAdminAndFindOtherKiosksMustBeOn": {
     "context": "Settings > Fleet Management > command result or follower status",
     "description": "Reason a fleet action failed or a kiosk update was skipped.",
@@ -7119,7 +7119,7 @@
       ]
     }
   },
-  "fleetErrorThatKioskDidNotAnswer": "Chioșcul nu a răspuns",
+  "fleetErrorThatKioskDidNotAnswer": "Acel chioșc nu a răspuns",
   "@fleetErrorThatKioskDidNotAnswer": {
     "context": "Settings > Fleet Management > command result or follower status",
     "description": "Reason a fleet action failed or a kiosk update was skipped.",
@@ -7637,7 +7637,7 @@
       ]
     }
   },
-  "fleetSearchSettings": "Căutați setări",
+  "fleetSearchSettings": "Căutați în setări",
   "@fleetSearchSettings": {
     "context": "Settings > Fleet Management > a profile > Categories, Credentials or Excluded settings",
     "description": "Visible label, help or status in this section.",
@@ -8649,7 +8649,7 @@
       ]
     }
   },
-  "gestureVoiceMute": "Dezactivați sau reactivați sunetul Voice Satellite",
+  "gestureVoiceMute": "Dezactivați sau reactivați microfonul Voice Satellite",
   "@gestureVoiceMute": {
     "context": "Settings > Gestures > Add gesture > Choose an action",
     "description": "Label or guidance in this section.",
@@ -10202,7 +10202,7 @@
       ]
     }
   },
-  "gestureUnavailable": "Nu este disponibil pe acest dispozitiv.",
+  "gestureUnavailable": "Indisponibil pe acest dispozitiv.",
   "@gestureUnavailable": {
     "context": "Settings > Gestures > Add gesture",
     "description": "Label or guidance in this section.",
@@ -10450,7 +10450,7 @@
       ]
     }
   },
-  "gestureButtonDefaults": "O apăsare de buton nerevendicată de niciun gest își păstrează rolul propriu: Acțiune răspunde, oprește sau închide ce sună și altfel pornește o comandă vocală, Microfon dezactivează sunetul Voice Satellite, iar butoanele de volum schimbă volumul.",
+  "gestureButtonDefaults": "O apăsare de buton nerevendicată de niciun gest își păstrează rolul propriu: Acțiune răspunde, oprește sau închide ce sună și altfel pornește o comandă vocală, Microfon dezactivează microfonul Voice Satellite, iar butoanele de volum schimbă volumul.",
   "@gestureButtonDefaults": {
     "context": "Gestures",
     "description": "Note under the gesture list on a device without a screen.",
@@ -10901,7 +10901,7 @@
       }
     }
   },
-  "intercomDecline": "Respingeți",
+  "intercomDecline": "Refuzați",
   "@intercomDecline": {
     "context": "Intercom call controls",
     "description": "Label or guidance in this section.",
@@ -10984,7 +10984,7 @@
       ]
     }
   },
-  "intercomMuted": "Sunet dezactivat",
+  "intercomMuted": "Microfon dezactivat",
   "@intercomMuted": {
     "context": "Intercom call controls",
     "description": "Label or guidance in this section.",
@@ -10995,7 +10995,7 @@
       ]
     }
   },
-  "intercomMute": "Dezactivați sunetul",
+  "intercomMute": "Dezactivați microfonul",
   "@intercomMute": {
     "context": "Intercom call controls",
     "description": "Label or guidance in this section.",
@@ -11441,7 +11441,7 @@
       ]
     }
   },
-  "intercomNeedsDiscovery": "interfonul necesită administrarea la distanță și Găsiți alte chioșcuri",
+  "intercomNeedsDiscovery": "interfonul necesită administrarea la distanță și „Găsiți alte chioșcuri”",
   "@intercomNeedsDiscovery": {
     "context": "Intercom command errors",
     "description": "Label or guidance in this section.",
@@ -11645,7 +11645,7 @@
       "remoteAdmin": []
     }
   },
-  "kioskHoldNotice": "Vizualizarea curentă rămâne până când îl dezactivați.",
+  "kioskHoldNotice": "Vizualizarea curentă rămâne până când dezactivați modul de menținere.",
   "@kioskHoldNotice": {
     "context": "Kiosk screen > navigation, downloads and status notices",
     "description": "Translate the visible message. Keep placeholders and any technical names unchanged.",
@@ -13024,7 +13024,7 @@
       ]
     }
   },
-  "libraryPlayNext": "Redați în continuare",
+  "libraryPlayNext": "Redați după piesa curentă",
   "@libraryPlayNext": {
     "context": "Music Library",
     "description": "Menu action: play after the current track.",
@@ -13114,7 +13114,7 @@
       ]
     }
   },
-  "libraryPlaysNext": "Se redă în continuare",
+  "libraryPlaysNext": "Se redă după piesa curentă",
   "@libraryPlaysNext": {
     "context": "Music Library",
     "description": "Toast after Play next.",
@@ -15711,7 +15711,7 @@
       ]
     }
   },
-  "pluginTurnOnEnablePluginsToInstall": "Activați Activați pluginurile pentru a instala acest plugin.",
+  "pluginTurnOnEnablePluginsToInstall": "Activați setarea „Activați pluginurile” pentru a instala acest plugin.",
   "@pluginTurnOnEnablePluginsToInstall": {
     "context": "Remote admin > Plugin Manager > install link",
     "description": "Visible label, help or status in this section.",
@@ -19031,7 +19031,7 @@
       }
     }
   },
-  "overviewMuted": "sunet dezactivat",
+  "overviewMuted": "microfon dezactivat",
   "@overviewMuted": {
     "context": "Remote admin > Overview > Status",
     "description": "Translate the interface text. Keep external names, versions and technical details unchanged.",
@@ -20361,7 +20361,7 @@
       ]
     }
   },
-  "settingCalendarWeekStartAppLanguageDescription": "Urmează limba aplicației dacă nu este setată.",
+  "settingCalendarWeekStartAppLanguageDescription": "Dacă nu este setată, ziua urmează limba aplicației.",
   "@settingCalendarWeekStartAppLanguageDescription": {
     "context": "Settings > Calendar > Display",
     "description": "Setting description.",
@@ -20634,7 +20634,7 @@
       ]
     }
   },
-  "settingCalendarFaceFocusTitle": "Concentrați-vă pe persoana de la chioșc",
+  "settingCalendarFaceFocusTitle": "Evidențiați persoana de la chioșc",
   "@settingCalendarFaceFocusTitle": {
     "context": "Settings > Calendar > Ground Control Vision Match",
     "description": "Setting label: the calendar puts the person Face Recognition names at the kiosk first.",
@@ -30685,7 +30685,7 @@
       ]
     }
   },
-  "settingAnnouncementsChimeTitle": "Sunet de avertizare înainte",
+  "settingAnnouncementsChimeTitle": "Semnal sonor înainte",
   "@settingAnnouncementsChimeTitle": {
     "context": "Settings > ESPHome > Announcements",
     "description": "Setting label.",
@@ -30698,7 +30698,7 @@
       ]
     }
   },
-  "settingAnnouncementsChimeDescription": "Redați un sunet de avertizare înaintea anunțului.",
+  "settingAnnouncementsChimeDescription": "Redați un semnal sonor înaintea anunțului.",
   "@settingAnnouncementsChimeDescription": {
     "context": "Settings > ESPHome > Announcements",
     "description": "Help below the setting.",
@@ -30711,7 +30711,7 @@
       ]
     }
   },
-  "settingAnnouncementsChimeFileTitle": "Sunetul de avertizare",
+  "settingAnnouncementsChimeFileTitle": "Semnalul sonor",
   "@settingAnnouncementsChimeFileTitle": {
     "context": "Settings > ESPHome > Announcements",
     "description": "Setting label.",
@@ -30763,7 +30763,7 @@
       ]
     }
   },
-  "esphomeChime": "Sunet de avertizare",
+  "esphomeChime": "Semnal sonor",
   "@esphomeChime": {
     "context": "Settings > ESPHome > Announcements",
     "description": "Interface label or status message.",
@@ -31114,7 +31114,7 @@
       ]
     }
   },
-  "esphomeOption70DbmSameRoom": "-70 dBm (aceeași cameră)",
+  "esphomeOption70DbmSameRoom": "-70 dBm (aceeași încăpere)",
   "@esphomeOption70DbmSameRoom": {
     "context": "Settings > ESPHome > Bluetooth Proxy",
     "description": "Choice label. The saved value stays unchanged.",
@@ -32497,7 +32497,7 @@
       ]
     }
   },
-  "settingClapDetectionDescription": "Strictă necesită bătăi din palme mai puternice, la intervale egale. Cameră mare lasă bătăilor timp să se stingă într-o încăpere cu ecou.",
+  "settingClapDetectionDescription": "„Strictă” necesită bătăi din palme mai puternice, la intervale egale. „Încăpere mare” lasă bătăilor timp să se stingă într-o încăpere cu ecou.",
   "@settingClapDetectionDescription": {
     "context": "Settings > Gestures",
     "description": "Help below this setting.",
@@ -32536,7 +32536,7 @@
       ]
     }
   },
-  "gestureStrictnessLargeRoom": "Cameră mare",
+  "gestureStrictnessLargeRoom": "Încăpere mare",
   "@gestureStrictnessLargeRoom": {
     "context": "Settings > Gestures",
     "description": "Clap detection option, for big rooms where claps echo.",
@@ -32562,7 +32562,7 @@
       ]
     }
   },
-  "gestureOffHelp": "Dezactivați gesturile este activat în setările Modului chioșc.",
+  "gestureOffHelp": "„Dezactivați gesturile” este activat în setările modului chioșc.",
   "@gestureOffHelp": {
     "context": "Settings > Gestures",
     "description": "Label or guidance in this section.",
@@ -32810,7 +32810,7 @@
       ]
     }
   },
-  "settingGesturesFaceWhoDescription": "Cu Persoane alese, gesturile Arătați degetele rulează doar cât timp una dintre persoanele alese mai jos este recunoscută la chioșc.",
+  "settingGesturesFaceWhoDescription": "Cu „Persoane alese”, gesturile „Arătați degetele” rulează doar cât timp una dintre persoanele alese mai jos este recunoscută la chioșc.",
   "@settingGesturesFaceWhoDescription": {
     "context": "Settings > Gestures > Ground Control Vision Match",
     "description": "Setting help. Use the same name for the Show fingers gesture as elsewhere in the Gestures page.",
@@ -32888,7 +32888,7 @@
       ]
     }
   },
-  "settingGroundControlEnabledDescriptionVisionMatch": "Conectați-vă la Kiosk Satellite Ground Control, care rulează Voice Match și Vision Match pe un computer suficient de puternic.",
+  "settingGroundControlEnabledDescriptionVisionMatch": "Conectați chioșcul la Kiosk Satellite Ground Control, care rulează Voice Match și Vision Match pe un computer suficient de puternic.",
   "@settingGroundControlEnabledDescriptionVisionMatch": {
     "context": "Settings > Ground Control",
     "description": "Translate the visible label or help. Keep Ground Control, Voice Match, Voice Satellite, Kiosk Satellite and Home Assistant unchanged. Vision Match is the feature's name, so it stays as it is.",
@@ -33596,7 +33596,7 @@
       ]
     }
   },
-  "recognitionCardCalendarFocused": "Calendar concentrat",
+  "recognitionCardCalendarFocused": "Calendar evidențiat",
   "@recognitionCardCalendarFocused": {
     "context": "Kiosk screen > recognition card",
     "description": "Next to the person's picture on the small card on the kiosk screen: the calendar put the person's calendar forward because their face was recognized (Settings > Calendar > Focus on who is at the kiosk). Keep it to two or three words.",
@@ -34851,7 +34851,7 @@
       ]
     }
   },
-  "settingHaAutoLoginTitle": "Conectați-vă automat",
+  "settingHaAutoLoginTitle": "Conectare automată",
   "@settingHaAutoLoginTitle": {
     "context": "Settings:Home Assistant Setup",
     "description": "Setting label.",
@@ -35429,7 +35429,7 @@
       ]
     }
   },
-  "settingHaHapticsDescription": "Vibrați când se folosesc butoane, comutatoare, carduri, glisoare și selectoare de termostat. Necesită un motor de vibrații.",
+  "settingHaHapticsDescription": "Dispozitivul vibrează când se folosesc butoane, comutatoare, carduri, glisoare și selectoare de termostat. Necesită un motor de vibrații.",
   "@settingHaHapticsDescription": {
     "context": "Settings:Home Assistant Setup:User Interface",
     "description": "Help below the setting.",
@@ -35598,7 +35598,7 @@
       ]
     }
   },
-  "settingHomeLauncherEnabledTitle": "Funcționați ca ecran principal",
+  "settingHomeLauncherEnabledTitle": "Folosiți ca ecran principal",
   "@settingHomeLauncherEnabledTitle": {
     "context": "Settings > Home Launcher",
     "description": "Setting label.",
@@ -35725,7 +35725,7 @@
       ]
     }
   },
-  "kioskDisabled": "Nu este ecranul principal. Activați Funcționați ca ecran principal mai sus.",
+  "kioskDisabled": "Nu este ecranul principal. Activați „Folosiți ca ecran principal” mai sus.",
   "@kioskDisabled": {
     "context": "Settings > Home Launcher > Status",
     "description": "Label or guidance in this section.",
@@ -35818,7 +35818,7 @@
       ]
     }
   },
-  "settingIntercomAnswerModeDescription": "Sună întreabă pe ecran. Răspuns automat deschide apelul după un sunet de avertizare.",
+  "settingIntercomAnswerModeDescription": "„Sună” întreabă pe ecran. „Răspuns automat” deschide apelul după un semnal sonor.",
   "@settingIntercomAnswerModeDescription": {
     "context": "Settings > Intercom > Answer",
     "description": "Help below this setting.",
@@ -36117,7 +36117,7 @@
       ]
     }
   },
-  "intercomAdminHelp": "Chioșcurile se găsesc și comunică între ele prin aceasta. Activați Gestionare la distanță și Găsiți alte chioșcuri în secțiunea Dispozitiv, apoi reveniți.",
+  "intercomAdminHelp": "Chioșcurile se găsesc și comunică între ele prin aceasta. Activați „Gestionare la distanță” și „Găsiți alte chioșcuri” în secțiunea Dispozitiv, apoi reveniți.",
   "@intercomAdminHelp": {
     "context": "Settings > Intercom",
     "description": "Label or guidance in this section.",
@@ -36290,7 +36290,7 @@
       ]
     }
   },
-  "intercomRosterDeviceHelp": "Chioșcurile cu Gestionare la distanță și Găsiți alte chioșcuri activate apar aici.",
+  "intercomRosterDeviceHelp": "Chioșcurile cu „Gestionare la distanță” și „Găsiți alte chioșcuri” activate apar aici.",
   "@intercomRosterDeviceHelp": {
     "context": "Settings > Intercom > Kiosks",
     "description": "Label or guidance in this section.",
@@ -36310,7 +36310,7 @@
       ]
     }
   },
-  "intercomRosterRemoteHelp": "Chioșcurile apar prin descoperirea în rețea sau prin apartenența salvată la flotă. Gestionare la distanță și Găsiți alte chioșcuri trebuie să fie activate.",
+  "intercomRosterRemoteHelp": "Chioșcurile apar prin descoperirea în rețea sau prin apartenența salvată la flotă. „Gestionare la distanță” și „Găsiți alte chioșcuri” trebuie să fie activate.",
   "@intercomRosterRemoteHelp": {
     "context": "Settings > Intercom > Kiosks",
     "description": "Label or guidance in this section.",
@@ -36411,7 +36411,7 @@
       ]
     }
   },
-  "settingIntercomTalkModeDescription": "Apăsați pentru a vorbi transmite cât timp butonul este ținut apăsat. Mâini libere ține microfonul deschis pe tot parcursul apelului.",
+  "settingIntercomTalkModeDescription": "„Apăsați pentru a vorbi” transmite cât timp butonul este ținut apăsat. „Mâini libere” ține microfonul deschis pe tot parcursul apelului.",
   "@settingIntercomTalkModeDescription": {
     "context": "Settings > Intercom > Talk",
     "description": "Help below this setting.",
@@ -36736,7 +36736,7 @@
       ]
     }
   },
-  "intercomOptionHangupRingingDecline": "Respingeți",
+  "intercomOptionHangupRingingDecline": "Refuzați",
   "@intercomOptionHangupRingingDecline": {
     "context": "Settings > Intercom > Talk",
     "description": "Visible option, the button declines the ringing call. Its stored value stays unchanged.",
@@ -37360,7 +37360,7 @@
       ]
     }
   },
-  "settingKioskStartOnBootTitle": "Porniți la boot",
+  "settingKioskStartOnBootTitle": "Pornire la boot",
   "@settingKioskStartOnBootTitle": {
     "context": "Settings > Kiosk Mode",
     "description": "Setting label.",
@@ -37425,7 +37425,7 @@
       ]
     }
   },
-  "settingKioskPinDescription": "Cerut după gestul de ieșire, înainte de deschiderea meniului. Lăsați gol pentru fără PIN.",
+  "settingKioskPinDescription": "Cerut după gestul de ieșire, înainte de deschiderea meniului. Lăsați gol pentru a nu folosi un PIN.",
   "@settingKioskPinDescription": {
     "context": "Settings > Kiosk Mode",
     "description": "Help below this setting.",
@@ -37737,7 +37737,7 @@
       ]
     }
   },
-  "settingKioskFaceSkipPinDescription": "Cu Persoane alese, meniul se deschide după gestul de ieșire fără PIN cât timp una dintre persoanele alese mai jos este recunoscută la chioșc.",
+  "settingKioskFaceSkipPinDescription": "Cu „Persoane alese”, meniul se deschide după gestul de ieșire fără PIN cât timp una dintre persoanele alese mai jos este recunoscută la chioșc.",
   "@settingKioskFaceSkipPinDescription": {
     "context": "Settings > Kiosk Mode > Ground Control Vision Match",
     "description": "Setting help.",
@@ -37970,7 +37970,7 @@
       ]
     }
   },
-  "settingLedIdleEnabledTitle": "Luminați în repaus",
+  "settingLedIdleEnabledTitle": "Lumini în repaus",
   "@settingLedIdleEnabledTitle": {
     "context": "Settings > LED Control",
     "description": "Setting label.",
@@ -38477,7 +38477,7 @@
       ]
     }
   },
-  "settingLedVoiceEnabledDescription": "Luminați cât timp Voice Satellite ascultă, procesează și răspunde.",
+  "settingLedVoiceEnabledDescription": "LED-urile se aprind cât timp Voice Satellite ascultă, procesează și răspunde.",
   "@settingLedVoiceEnabledDescription": {
     "context": "Settings > LED Control",
     "description": "Setting description.",
@@ -38568,7 +38568,7 @@
       ]
     }
   },
-  "settingLedVoiceMutedTitle": "Afișați când sunetul este dezactivat",
+  "settingLedVoiceMutedTitle": "Afișați când microfonul este dezactivat",
   "@settingLedVoiceMutedTitle": {
     "context": "Settings > LED Control",
     "description": "Setting label.",
@@ -38581,7 +38581,7 @@
       ]
     }
   },
-  "settingLedVoiceMutedDescription": "Rămân aprinse cât timp sunetul Voice Satellite este dezactivat.",
+  "settingLedVoiceMutedDescription": "Rămân aprinse cât timp microfonul Voice Satellite este dezactivat.",
   "@settingLedVoiceMutedDescription": {
     "context": "Settings > LED Control",
     "description": "Setting description.",
@@ -38594,7 +38594,7 @@
       ]
     }
   },
-  "settingLedVoiceMutedColorTitle": "Culoare la sunet dezactivat",
+  "settingLedVoiceMutedColorTitle": "Culoare la microfon dezactivat",
   "@settingLedVoiceMutedColorTitle": {
     "context": "Settings > LED Control",
     "description": "Setting label.",
@@ -38607,7 +38607,7 @@
       ]
     }
   },
-  "settingLedVoiceMutedColorDescription": "Culoarea luminilor cât timp sunetul este dezactivat.",
+  "settingLedVoiceMutedColorDescription": "Culoarea luminilor cât timp microfonul este dezactivat.",
   "@settingLedVoiceMutedColorDescription": {
     "context": "Settings > LED Control",
     "description": "Setting description.",
@@ -38971,7 +38971,7 @@
       ]
     }
   },
-  "settingLedMediaEnabledDescription": "Luminați cât timp se redă muzică pe acest dispozitiv.",
+  "settingLedMediaEnabledDescription": "LED-urile se aprind cât timp se redă muzică pe acest dispozitiv.",
   "@settingLedMediaEnabledDescription": {
     "context": "Settings > LED Control",
     "description": "Setting description.",
@@ -39158,7 +39158,7 @@
       ]
     }
   },
-  "settingLockdownAllowScreensaverDescription": "Permite rularea economizorului de ecran cât timp ecranul este blocat. Închiderea la mișcare rămâne dezactivată până la ridicarea blocării.",
+  "settingLockdownAllowScreensaverDescription": "Permite rularea economizorului de ecran cât timp ecranul este blocat. „Închidere la mișcare” rămâne dezactivată până la ridicarea blocării.",
   "@settingLockdownAllowScreensaverDescription": {
     "context": "Lockdown Mode > Allow screensaver",
     "description": "Help below this setting.",
@@ -39238,7 +39238,7 @@
       ]
     }
   },
-  "lockdownExplanation": "Modul de blocare face tabloul de bord neinteractiv, activează toate protecțiile Modului chioșc fără a vă modifica setările Modului chioșc și dezactivează detectarea cuvântului de activare cât timp este activ. Cu Protecția interfeței de sistem activată (mai sus), sunt blocate și panoul de notificări și aplicațiile recente. Home Assistant primește un comutator Modul de blocare prin ESPHome.",
+  "lockdownExplanation": "Modul de blocare face tabloul de bord neinteractiv, activează toate protecțiile modului chioșc fără a vă modifica setările modului chioșc și dezactivează detectarea cuvântului de activare cât timp este activ. Cu Protecția interfeței de sistem activată (mai sus), sunt blocate și panoul de notificări și aplicațiile recente. Home Assistant primește un comutator Modul de blocare prin ESPHome.",
   "@lockdownExplanation": {
     "context": "Lockdown Mode",
     "description": "Explanation below the permission group.",
@@ -39271,7 +39271,7 @@
       ]
     }
   },
-  "settingLockdownFaceDisableDescription": "Cu Persoane alese, modul de blocare se dezactivează când una dintre persoanele alese mai jos este recunoscută la chioșc. Lăsați pe Nimeni dacă blocați ecranul pentru a-l curăța.",
+  "settingLockdownFaceDisableDescription": "Cu „Persoane alese”, modul de blocare se dezactivează când una dintre persoanele alese mai jos este recunoscută la chioșc. Lăsați pe „Nimeni” dacă blocați ecranul pentru a-l curăța.",
   "@settingLockdownFaceDisableDescription": {
     "context": "Settings > Lockdown Mode > Ground Control Vision Match",
     "description": "Setting help.",
@@ -39649,7 +39649,7 @@
       ]
     }
   },
-  "settingSendspinDismissKeepsPlayingTitle": "Continuați redarea la închidere",
+  "settingSendspinDismissKeepsPlayingTitle": "Redarea continuă la închidere",
   "@settingSendspinDismissKeepsPlayingTitle": {
     "context": "Settings > Media Player > Floating Player",
     "description": "Setting label.",
@@ -43628,7 +43628,7 @@
       ]
     }
   },
-  "settingNativeDashboardsHapticsDescription": "Vibrați când se folosesc butoanele, glisoarele și selectoarele de pe tablourile de bord native. Necesită un motor de vibrații.",
+  "settingNativeDashboardsHapticsDescription": "Dispozitivul vibrează când se folosesc butoanele, glisoarele și selectoarele de pe tablourile de bord native. Necesită un motor de vibrații.",
   "@settingNativeDashboardsHapticsDescription": {
     "context": "Settings:Native Dashboards",
     "description": "Help below the Enable haptics setting.",
@@ -46935,7 +46935,7 @@
       ]
     }
   },
-  "nativeDashboardsTemplateTabletHint": "O prezentare generală cu o cameră, lumini pe camere și climatizare.",
+  "nativeDashboardsTemplateTabletHint": "O prezentare generală cu o cameră video, lumini pe încăperi și climatizare.",
   "@nativeDashboardsTemplateTabletHint": {
     "context": "Native Dashboards:Dashboards",
     "description": "What the built-in tablet template has, under its name in the Start from template picker.",
@@ -47378,7 +47378,7 @@
       ]
     }
   },
-  "settingAdaptiveBrightnessDescription": "Estompați ecranul pe măsură ce camera devine mai întunecată, folosind senzorul de lumină ambientală.",
+  "settingAdaptiveBrightnessDescription": "Estompați ecranul pe măsură ce încăperea devine mai întunecată, folosind senzorul de lumină ambientală.",
   "@settingAdaptiveBrightnessDescription": {
     "context": "Settings:Screen & Audio:Adaptive brightness",
     "description": "Help below the setting.",
@@ -47404,7 +47404,7 @@
       ]
     }
   },
-  "settingAdaptiveUseEntityDescription": "Citiți nivelul de lumină din cameră de la un senzor Home Assistant.",
+  "settingAdaptiveUseEntityDescription": "Citiți nivelul de lumină din încăpere de la un senzor Home Assistant.",
   "@settingAdaptiveUseEntityDescription": {
     "context": "Settings:Screen & Audio:Adaptive brightness",
     "description": "Help below the setting.",
@@ -47456,7 +47456,7 @@
       ]
     }
   },
-  "settingAdaptiveMinBrightnessDescription": "Luminozitatea ecranului într-o cameră întunecată.",
+  "settingAdaptiveMinBrightnessDescription": "Luminozitatea ecranului într-o încăpere întunecată.",
   "@settingAdaptiveMinBrightnessDescription": {
     "context": "Settings:Screen & Audio:Adaptive brightness",
     "description": "Help below the setting.",
@@ -47482,7 +47482,7 @@
       ]
     }
   },
-  "settingAdaptiveMaxBrightnessDescription": "Luminozitatea ecranului într-o cameră luminoasă.",
+  "settingAdaptiveMaxBrightnessDescription": "Luminozitatea ecranului într-o încăpere luminoasă.",
   "@settingAdaptiveMaxBrightnessDescription": {
     "context": "Settings:Screen & Audio:Adaptive brightness",
     "description": "Help below the setting.",
@@ -47495,7 +47495,7 @@
       ]
     }
   },
-  "settingAdaptiveDarkLuxTitle": "Cameră întunecată (lx)",
+  "settingAdaptiveDarkLuxTitle": "Încăpere întunecată (lx)",
   "@settingAdaptiveDarkLuxTitle": {
     "context": "Settings:Screen & Audio:Adaptive brightness",
     "description": "Setting label.",
@@ -47521,7 +47521,7 @@
       ]
     }
   },
-  "settingAdaptiveBrightLuxTitle": "Cameră luminoasă (lx)",
+  "settingAdaptiveBrightLuxTitle": "Încăpere luminoasă (lx)",
   "@settingAdaptiveBrightLuxTitle": {
     "context": "Settings:Screen & Audio:Adaptive brightness",
     "description": "Setting label.",
@@ -47547,7 +47547,7 @@
       ]
     }
   },
-  "screenAudioAdaptiveHint": "Urmați lumina din cameră cu senzorul de lumină ambientală",
+  "screenAudioAdaptiveHint": "Urmați lumina din încăpere cu senzorul de lumină ambientală",
   "@screenAudioAdaptiveHint": {
     "context": "Settings:Screen & Audio:Adaptive brightness",
     "description": "Heading, choice, status or guidance shown in this group.",
@@ -47560,7 +47560,7 @@
       ]
     }
   },
-  "screenAudioAdaptiveNote": "Nivelul într-o cameră luminoasă. Luminozitatea adaptivă îl reduce de acolo.",
+  "screenAudioAdaptiveNote": "Nivelul într-o încăpere luminoasă. Luminozitatea adaptivă îl reduce de acolo.",
   "@screenAudioAdaptiveNote": {
     "context": "Settings:Screen & Audio:Adaptive brightness",
     "description": "Heading, choice, status or guidance shown in this group.",
@@ -47832,7 +47832,7 @@
       ]
     }
   },
-  "settingAdaptiveVolumeDescription": "Reduceți volumul pe măsură ce camera devine mai liniștită, folosind microfonul.",
+  "settingAdaptiveVolumeDescription": "Reduceți volumul pe măsură ce încăperea devine mai liniștită, folosind microfonul.",
   "@settingAdaptiveVolumeDescription": {
     "context": "Settings:Screen & Audio:Adaptive volume",
     "description": "Help below the setting.",
@@ -47858,7 +47858,7 @@
       ]
     }
   },
-  "settingAdaptiveVolumeAssistantDescription": "Răspunsuri vocale și sunete de avertizare.",
+  "settingAdaptiveVolumeAssistantDescription": "Răspunsuri vocale și semnale sonore.",
   "@settingAdaptiveVolumeAssistantDescription": {
     "context": "Settings:Screen & Audio:Adaptive volume",
     "description": "Help below the setting.",
@@ -47936,7 +47936,7 @@
       ]
     }
   },
-  "settingAdaptiveVolumeCurveSliderDescription": "Volumul la fiecare nivel de zgomot din cameră, ca procent din glisorul acelui volum din Ecran și audio.",
+  "settingAdaptiveVolumeCurveSliderDescription": "Volumul la fiecare nivel de zgomot din încăpere, ca procent din glisorul acelui volum din Ecran și audio.",
   "@settingAdaptiveVolumeCurveSliderDescription": {
     "context": "Settings:Screen & Audio:Adaptive volume",
     "description": "Help below the setting.",
@@ -47962,7 +47962,7 @@
       ]
     }
   },
-  "screenAudioAdaptiveVolumeHint": "Urmați zgomotul din cameră cu microfonul",
+  "screenAudioAdaptiveVolumeHint": "Urmați zgomotul din încăpere cu microfonul",
   "@screenAudioAdaptiveVolumeHint": {
     "context": "Settings:Screen & Audio:Adaptive volume",
     "description": "Hint under the row that opens the Adaptive volume page.",
@@ -47988,7 +47988,7 @@
       ]
     }
   },
-  "screenAudioRoomNoise": "Zgomotul din cameră",
+  "screenAudioRoomNoise": "Zgomotul din încăpere",
   "@screenAudioRoomNoise": {
     "context": "Settings:Screen & Audio:Adaptive volume",
     "description": "Label of the live room noise reading.",
@@ -48014,7 +48014,7 @@
       ]
     }
   },
-  "screenAudioRoomNoiseHolds": "Valoarea rămâne fixă cât timp acest dispozitiv redă. Schimbările din cameră din timpul redării nu sunt folosite.",
+  "screenAudioRoomNoiseHolds": "Valoarea rămâne fixă cât timp acest dispozitiv redă. Schimbările din încăpere din timpul redării nu sunt folosite.",
   "@screenAudioRoomNoiseHolds": {
     "context": "Settings:Screen & Audio:Adaptive volume",
     "description": "Note under the live room noise reading.",
@@ -48072,7 +48072,7 @@
       ]
     }
   },
-  "screenAudioVolumeCurveNoise": "Zgomotul din cameră (dBFS)",
+  "screenAudioVolumeCurveNoise": "Zgomotul din încăpere (dBFS)",
   "@screenAudioVolumeCurveNoise": {
     "context": "Settings:Screen & Audio:Adaptive volume",
     "description": "Field label in the dialog that edits one point of the volume curve.",
@@ -48183,7 +48183,7 @@
       ]
     }
   },
-  "screenAudioVolumeTestAssistant": "Testați volumul Asistent",
+  "screenAudioVolumeTestAssistant": "Testați volumul asistentului",
   "@screenAudioVolumeTestAssistant": {
     "context": "Settings:Screen & Audio:Adaptive volume",
     "description": "Label of the row whose button plays a test announcement at the Assistant volume.",
@@ -48196,7 +48196,7 @@
       ]
     }
   },
-  "screenAudioVolumeTestAssistantHint": "Redă un anunț Voice Satellite la volumul Asistent. Necesită Voice Satellite configurat în Home Assistant.",
+  "screenAudioVolumeTestAssistantHint": "Redă un anunț Voice Satellite la volumul asistentului. Necesită Voice Satellite configurat în Home Assistant.",
   "@screenAudioVolumeTestAssistantHint": {
     "context": "Settings:Screen & Audio:Adaptive volume",
     "description": "Help below the Test Assistant volume row.",
@@ -48209,7 +48209,7 @@
       ]
     }
   },
-  "screenAudioVolumeTestMedia": "Testați volumul Media",
+  "screenAudioVolumeTestMedia": "Testați volumul media",
   "@screenAudioVolumeTestMedia": {
     "context": "Settings:Screen & Audio:Adaptive volume",
     "description": "Label of the row whose button plays a test announcement at the Media volume.",
@@ -48222,7 +48222,7 @@
       ]
     }
   },
-  "screenAudioVolumeTestMediaHint": "Redă un anunț ESPHome la volumul Media. Necesită Anunțuri activate în ESPHome.",
+  "screenAudioVolumeTestMediaHint": "Redă un anunț ESPHome la volumul media. Necesită „Anunțuri” activate în ESPHome.",
   "@screenAudioVolumeTestMediaHint": {
     "context": "Settings:Screen & Audio:Adaptive volume",
     "description": "Help below the Test Media volume row. Announcements is the name of a settings page under ESPHome.",
@@ -48761,7 +48761,7 @@
       ]
     }
   },
-  "screenAudioMicrophoneNote": "Ajustați captura pentru microfonul și camera dumneavoastră. Testați cuvintele de activare și interacțiunile vocale după modificarea acestor setări.",
+  "screenAudioMicrophoneNote": "Ajustați captura pentru microfonul și încăperea dumneavoastră. Testați cuvintele de activare și interacțiunile vocale după modificarea acestor setări.",
   "@screenAudioMicrophoneNote": {
     "context": "Settings:Screen & Audio:Microphone settings",
     "description": "Heading, choice, status or guidance shown in this group.",
@@ -49397,7 +49397,7 @@
       ]
     }
   },
-  "settingAssistantVolumeDescription": "Răspunsurile vocale și sunetele de avertizare se redau la această proporție din volumul principal, independent de volumul media.",
+  "settingAssistantVolumeDescription": "Răspunsurile vocale și semnalele sonore se redau la această proporție din volumul principal, independent de volumul media.",
   "@settingAssistantVolumeDescription": {
     "context": "Settings:Screen & Audio:Audio Volume",
     "description": "Help below the setting.",
@@ -49462,7 +49462,7 @@
       ]
     }
   },
-  "screenAudioMasterHelp": "Volumul dispozitivului. Volumele media, interfon și asistent se scalează sub acesta.",
+  "screenAudioMasterHelp": "Volumul dispozitivului. Volumele media, al interfonului și al asistentului sunt proporționale cu acesta.",
   "@screenAudioMasterHelp": {
     "context": "Settings:Screen & Audio:Audio Volume",
     "description": "Heading, choice, status or guidance shown in this group.",
@@ -49475,7 +49475,7 @@
       ]
     }
   },
-  "settingScreensaverBlackHideExtrasTitle": "Ascundeți toate extrele",
+  "settingScreensaverBlackHideExtrasTitle": "Ascundeți toate elementele suplimentare",
   "@settingScreensaverBlackHideExtrasTitle": {
     "context": "Settings:Screensaver:Black screensaver",
     "description": "Setting label.",
@@ -49657,7 +49657,7 @@
       ]
     }
   },
-  "settingScreensaverCelestialDaytimeDescription": "Luminați cerul și estompați stelele cât timp Soarele este pe cer. Dezactivați pentru a afișa cerul nopții toată ziua.",
+  "settingScreensaverCelestialDaytimeDescription": "Cerul se luminează și stelele se estompează cât timp Soarele este pe cer. Dezactivați pentru a afișa cerul nopții toată ziua.",
   "@settingScreensaverCelestialDaytimeDescription": {
     "context": "Settings:Screensaver:Celestial screensaver:Sky",
     "description": "Help below the setting.",
@@ -51290,7 +51290,7 @@
       ]
     }
   },
-  "settingScreensaverClockNightTitle": "Mod de noapte",
+  "settingScreensaverClockNightTitle": "Modul de noapte",
   "@settingScreensaverClockNightTitle": {
     "context": "Settings:Screensaver:Clock screensaver",
     "description": "Setting label.",
@@ -51303,7 +51303,7 @@
       ]
     }
   },
-  "settingScreensaverClockNightDescription": "Recolorați ceasul cât timp camera este întunecată.",
+  "settingScreensaverClockNightDescription": "Recolorați ceasul cât timp încăperea este întunecată.",
   "@settingScreensaverClockNightDescription": {
     "context": "Settings:Screensaver:Clock screensaver",
     "description": "Help below the setting.",
@@ -51407,7 +51407,7 @@
       ]
     }
   },
-  "settingScreensaverClockNightHideBackgroundDescription": "Folosiți culoarea fundalului de noapte în locul fotografiei cât timp Modul de noapte este activ.",
+  "settingScreensaverClockNightHideBackgroundDescription": "Folosiți culoarea fundalului de noapte în locul fotografiei cât timp modul de noapte este activ.",
   "@settingScreensaverClockNightHideBackgroundDescription": {
     "context": "Settings:Screensaver:Clock screensaver",
     "description": "Help below the setting.",
@@ -51433,7 +51433,7 @@
       ]
     }
   },
-  "settingScreensaverClockNightHideWidgetsDescription": "Afișați doar ceasul cât timp Modul de noapte este activ.",
+  "settingScreensaverClockNightHideWidgetsDescription": "Afișați doar ceasul cât timp modul de noapte este activ.",
   "@settingScreensaverClockNightHideWidgetsDescription": {
     "context": "Settings:Screensaver:Clock screensaver",
     "description": "Help below the setting.",
@@ -51772,7 +51772,7 @@
       ]
     }
   },
-  "settingScreensaverClockNightTurnOffMinutesDescription": "Oprește ecranul după ce Modul de noapte a durat timpul setat și îl repornește când camera se luminează. Setați 0 pentru a menține ecranul pornit. Necesită permisiunea Administrator de dispozitiv.",
+  "settingScreensaverClockNightTurnOffMinutesDescription": "Oprește ecranul după ce modul de noapte a durat timpul setat și îl repornește când încăperea se luminează. Setați 0 pentru a menține ecranul pornit. Necesită permisiunea Administrator de dispozitiv.",
   "@settingScreensaverClockNightTurnOffMinutesDescription": {
     "context": "Settings:Screensaver:Clock screensaver:Night mode",
     "description": "Help below the setting.",
@@ -51785,7 +51785,7 @@
       ]
     }
   },
-  "screensaverNightTurnOffWarning": "Când afișajul se oprește efectiv, preia controlul gestionarea energiei proprie a tabletei. Multe modele Android se comportă greșit în această stare: Wi-Fi intră în repaus sau se deconectează, entitățile Home Assistant devin indisponibile, accesul la cameră poate fi revocat, iar unele modele opresc aplicațiile din fundal. Unii senzori de lumină nu mai raportează nici ei cu afișajul oprit, așa că ecranul s-ar putea să nu se mai aprindă singur când camera se luminează. Ce se întâmplă depinde de producător.\n\nAlternativa sigură este Folosiți un ecran negru în schimb. Ecranul arată la fel de întunecat, iar aplicația păstrează controlul complet.",
+  "screensaverNightTurnOffWarning": "Când afișajul se oprește efectiv, preia controlul gestionarea energiei proprie a tabletei. Multe modele Android se comportă greșit în această stare: Wi-Fi intră în repaus sau se deconectează, entitățile Home Assistant devin indisponibile, accesul la cameră poate fi revocat, iar unele modele opresc aplicațiile din fundal. Unii senzori de lumină nu mai raportează nici ei cu afișajul oprit, așa că ecranul s-ar putea să nu se mai aprindă singur când încăperea se luminează. Ce se întâmplă depinde de producător.\n\nAlternativa sigură este „Ecran negru în loc de oprire”. Ecranul arată la fel de întunecat, iar aplicația păstrează controlul complet.",
   "@screensaverNightTurnOffWarning": {
     "context": "Settings:Screensaver:Clock screensaver:Night mode",
     "description": "Warning before Night mode is allowed to power the screen off.",
@@ -52117,7 +52117,7 @@
       ]
     }
   },
-  "screensaverDetectionMotionPrecedence": "Închidere la mișcare este activată și are prioritate, așa că detectarea fețelor rămâne inactivă până când este dezactivată.",
+  "screensaverDetectionMotionPrecedence": "„Închidere la mișcare” este activată și are prioritate, așa că detectarea fețelor rămâne inactivă până când este dezactivată.",
   "@screensaverDetectionMotionPrecedence": {
     "context": "Settings > Screensaver > Face Detection",
     "description": "Label or guidance in this section.",
@@ -52182,7 +52182,7 @@
       ]
     }
   },
-  "settingScreensaverFaceWhoDescription": "Cu Persoane alese, doar persoanele alese mai jos închid sau amână economizorul de ecran.",
+  "settingScreensaverFaceWhoDescription": "Cu „Persoane alese”, doar persoanele alese mai jos închid sau amână economizorul de ecran.",
   "@settingScreensaverFaceWhoDescription": {
     "context": "Settings > Screensaver > Face Detection > Ground Control Vision Match",
     "description": "Setting help. Keep Ground Control, Face Recognition, Vision Match, Voice Match, Kiosk Satellite and Home Assistant unchanged.",
@@ -52660,7 +52660,7 @@
       ]
     }
   },
-  "settingScreensaverNotificationBrightnessTitle": "Luminați pentru notificări",
+  "settingScreensaverNotificationBrightnessTitle": "Mai luminos pentru notificări",
   "@settingScreensaverNotificationBrightnessTitle": {
     "context": "Settings:Screensaver",
     "description": "Setting label.",
@@ -52686,7 +52686,7 @@
       ]
     }
   },
-  "settingScreensaverTouchBrightnessSecondsTitle": "Luminați la atingere",
+  "settingScreensaverTouchBrightnessSecondsTitle": "Mai luminos la atingere",
   "@settingScreensaverTouchBrightnessSecondsTitle": {
     "context": "Settings:Screensaver",
     "description": "Setting label.",
@@ -52738,7 +52738,7 @@
       ]
     }
   },
-  "settingScreensaverScreenOffWakeToScreensaverTitle": "Treziți la economizorul de ecran",
+  "settingScreensaverScreenOffWakeToScreensaverTitle": "Trezire la economizorul de ecran",
   "@settingScreensaverScreenOffWakeToScreensaverTitle": {
     "context": "Settings:Screensaver",
     "description": "Setting label.",
@@ -52751,7 +52751,7 @@
       ]
     }
   },
-  "settingScreensaverScreenOffWakeToScreensaverDescriptionSources": "Alegeți ce readuce economizorul de ecran în locul tabloului de bord după ce ecranul s-a oprit. Numărătoarea Opriți ecranul după o ia de la capăt.",
+  "settingScreensaverScreenOffWakeToScreensaverDescriptionSources": "Alegeți ce readuce economizorul de ecran în locul tabloului de bord după ce ecranul s-a oprit. Numărătoarea „Opriți ecranul după” o ia de la capăt.",
   "@settingScreensaverScreenOffWakeToScreensaverDescriptionSources": {
     "context": "Settings:Screensaver",
     "description": "Help below the setting.",
@@ -52855,7 +52855,7 @@
       ]
     }
   },
-  "screensaverWakeSourceTouchRequires": "Necesită atât „Opriți ecranul după”, cât și „Folosiți un ecran negru în schimb”.",
+  "screensaverWakeSourceTouchRequires": "Necesită atât „Opriți ecranul după”, cât și „Ecran negru în loc de oprire”.",
   "@screensaverWakeSourceTouchRequires": {
     "context": "Settings:Screensaver:Wake to screensaver",
     "description": "Hint under the grayed-out Touch choice in the Wake to screensaver dialog. Both quoted names are other settings on the same page.",
@@ -53102,7 +53102,7 @@
       ]
     }
   },
-  "settingScreensaverScreenOffBlackTitle": "Folosiți un ecran negru în schimb",
+  "settingScreensaverScreenOffBlackTitle": "Ecran negru în loc de oprire",
   "@settingScreensaverScreenOffBlackTitle": {
     "context": "Settings:Screensaver",
     "description": "Setting label.",
@@ -53598,7 +53598,7 @@
       ]
     }
   },
-  "settingScreensaverGlanceHapticsDescription": "Vibrați când atingeți o entitate care are o acțiune la atingere. Necesită un motor de vibrații.",
+  "settingScreensaverGlanceHapticsDescription": "Dispozitivul vibrează când atingeți o entitate care are o acțiune la atingere. Necesită un motor de vibrații.",
   "@settingScreensaverGlanceHapticsDescription": {
     "context": "Settings > Screensaver > At a Glance",
     "description": "Help below this setting.",
@@ -53637,7 +53637,7 @@
       ]
     }
   },
-  "settingScreensaverGlanceFaceWhoDescription": "Cu Persoane alese, acțiunile la atingere rulează doar cât timp una dintre persoanele alese mai jos este recunoscută la chioșc.",
+  "settingScreensaverGlanceFaceWhoDescription": "Cu „Persoane alese”, acțiunile la atingere rulează doar cât timp una dintre persoanele alese mai jos este recunoscută la chioșc.",
   "@settingScreensaverGlanceFaceWhoDescription": {
     "context": "Settings > Screensaver > At a Glance > Ground Control Vision Match",
     "description": "Setting help. Chosen people is the option label. Keep Ground Control, Face Recognition, Vision Match, Voice Match, Kiosk Satellite and Home Assistant unchanged.",
@@ -57394,7 +57394,7 @@
       ]
     }
   },
-  "settingScreensaverDismissOnMotionTitle": "Închideți la mișcare",
+  "settingScreensaverDismissOnMotionTitle": "Închidere la mișcare",
   "@settingScreensaverDismissOnMotionTitle": {
     "context": "Settings > Screensaver > Motion Detection",
     "description": "Setting label.",
@@ -58380,7 +58380,7 @@
       ]
     }
   },
-  "screensaverScreenOffFollow": "Urmează setarea Opriți ecranul după.",
+  "screensaverScreenOffFollow": "Urmează setarea „Opriți ecranul după”.",
   "@screensaverScreenOffFollow": {
     "context": "Settings:Screensaver:Scheduled Screensavers",
     "description": "Label, status or guidance in this section.",
@@ -58432,7 +58432,7 @@
       ]
     }
   },
-  "screensaverMotion": "Închideți la mișcare",
+  "screensaverMotion": "Închidere la mișcare",
   "@screensaverMotion": {
     "context": "Settings:Screensaver:Scheduled Screensavers",
     "description": "Label, status or guidance in this section.",
@@ -58562,7 +58562,7 @@
       ]
     }
   },
-  "screensaverSummaryMotionOn": "Mișcare activată",
+  "screensaverSummaryMotionOn": "Mișcare: activat",
   "@screensaverSummaryMotionOn": {
     "context": "Settings:Screensaver:Scheduled Screensavers",
     "description": "Summary of an explicit schedule override.",
@@ -58575,7 +58575,7 @@
       ]
     }
   },
-  "screensaverSummaryMotionOff": "Mișcare dezactivată",
+  "screensaverSummaryMotionOff": "Mișcare: dezactivat",
   "@screensaverSummaryMotionOff": {
     "context": "Settings:Screensaver:Scheduled Screensavers",
     "description": "Summary of an explicit schedule override.",
@@ -58588,7 +58588,7 @@
       ]
     }
   },
-  "screensaverSummaryFaceOn": "Față activată",
+  "screensaverSummaryFaceOn": "Fețe: activat",
   "@screensaverSummaryFaceOn": {
     "context": "Settings:Screensaver:Scheduled Screensavers",
     "description": "Summary of an explicit schedule override.",
@@ -58601,7 +58601,7 @@
       ]
     }
   },
-  "screensaverSummaryFaceOff": "Față dezactivată",
+  "screensaverSummaryFaceOff": "Fețe: dezactivat",
   "@screensaverSummaryFaceOff": {
     "context": "Settings:Screensaver:Scheduled Screensavers",
     "description": "Summary of an explicit schedule override.",
@@ -58614,7 +58614,7 @@
       ]
     }
   },
-  "screensaverSummaryProximityOn": "Proximitate activată",
+  "screensaverSummaryProximityOn": "Proximitate: activat",
   "@screensaverSummaryProximityOn": {
     "context": "Settings:Screensaver:Scheduled Screensavers",
     "description": "Summary of an explicit schedule override.",
@@ -58627,7 +58627,7 @@
       ]
     }
   },
-  "screensaverSummaryProximityOff": "Proximitate dezactivată",
+  "screensaverSummaryProximityOff": "Proximitate: dezactivat",
   "@screensaverSummaryProximityOff": {
     "context": "Settings:Screensaver:Scheduled Screensavers",
     "description": "Summary of an explicit schedule override.",
@@ -58640,7 +58640,7 @@
       ]
     }
   },
-  "screensaverSummaryPersonOn": "Persoană activată",
+  "screensaverSummaryPersonOn": "Persoane: activat",
   "@screensaverSummaryPersonOn": {
     "context": "Settings:Screensaver:Scheduled Screensavers",
     "description": "Summary of an explicit schedule override.",
@@ -58653,7 +58653,7 @@
       ]
     }
   },
-  "screensaverSummaryPersonOff": "Persoană dezactivată",
+  "screensaverSummaryPersonOff": "Persoane: dezactivat",
   "@screensaverSummaryPersonOff": {
     "context": "Settings:Screensaver:Scheduled Screensavers",
     "description": "Summary of an explicit schedule override.",
@@ -58666,7 +58666,7 @@
       ]
     }
   },
-  "screensaverSummaryWidgetsOn": "Widgeturi activate",
+  "screensaverSummaryWidgetsOn": "Widgeturi: activat",
   "@screensaverSummaryWidgetsOn": {
     "context": "Settings:Screensaver:Scheduled Screensavers",
     "description": "Summary of an explicit schedule override.",
@@ -58679,7 +58679,7 @@
       ]
     }
   },
-  "screensaverSummaryWidgetsOff": "Widgeturi dezactivate",
+  "screensaverSummaryWidgetsOff": "Widgeturi: dezactivat",
   "@screensaverSummaryWidgetsOff": {
     "context": "Settings:Screensaver:Scheduled Screensavers",
     "description": "Summary of an explicit schedule override.",
@@ -58692,7 +58692,7 @@
       ]
     }
   },
-  "screensaverSummaryGlanceOn": "Dintr-o privire activat",
+  "screensaverSummaryGlanceOn": "Dintr-o privire: activat",
   "@screensaverSummaryGlanceOn": {
     "context": "Settings:Screensaver:Scheduled Screensavers",
     "description": "Summary of an explicit schedule override.",
@@ -58705,7 +58705,7 @@
       ]
     }
   },
-  "screensaverSummaryGlanceOff": "Dintr-o privire dezactivat",
+  "screensaverSummaryGlanceOff": "Dintr-o privire: dezactivat",
   "@screensaverSummaryGlanceOff": {
     "context": "Settings:Screensaver:Scheduled Screensavers",
     "description": "Summary of an explicit schedule override.",
@@ -58718,7 +58718,7 @@
       ]
     }
   },
-  "screensaverSummaryNowPlayingOn": "Redare în curs activată",
+  "screensaverSummaryNowPlayingOn": "Redare în curs: activat",
   "@screensaverSummaryNowPlayingOn": {
     "context": "Settings:Screensaver:Scheduled Screensavers",
     "description": "Summary of an explicit schedule override.",
@@ -58731,7 +58731,7 @@
       ]
     }
   },
-  "screensaverSummaryNowPlayingOff": "Redare în curs dezactivată",
+  "screensaverSummaryNowPlayingOff": "Redare în curs: dezactivat",
   "@screensaverSummaryNowPlayingOff": {
     "context": "Settings:Screensaver:Scheduled Screensavers",
     "description": "Summary of an explicit schedule override.",
@@ -61212,7 +61212,7 @@
     "context": "Settings > Voice Satellite > Assistant",
     "description": "Translate the visible label or help. Keep Voice Satellite, Kiosk Satellite, Home Assistant, ESPHome, HACS and model names unchanged."
   },
-  "settingVoiceTtsOutputDescription": "Sunetele de avertizare, răspunsurile, anunțurile și alertele temporizatoarelor se redau pe acest difuzor.",
+  "settingVoiceTtsOutputDescription": "Semnalele sonore, răspunsurile, anunțurile și alertele temporizatoarelor se redau pe acest difuzor.",
   "@settingVoiceTtsOutputDescription": {
     "context": "Settings > Voice Satellite > Assistant",
     "description": "Translate the visible label or help. Keep Voice Satellite, Kiosk Satellite, Home Assistant, ESPHome, HACS and model names unchanged."
@@ -61237,7 +61237,7 @@
     "context": "Settings > Voice Satellite > Assistant",
     "description": "Translate the visible label or help. Keep Voice Satellite, Kiosk Satellite, Home Assistant, ESPHome, HACS and model names unchanged."
   },
-  "voiceChimesPage": "Sunete de avertizare",
+  "voiceChimesPage": "Semnale sonore",
   "@voiceChimesPage": {
     "context": "Settings > Voice Satellite > Chimes",
     "description": "Chime selection, playback or help shown on the device and in Remote Admin.",
@@ -61419,7 +61419,7 @@
       ]
     }
   },
-  "settingVoiceWakeSoundTitle": "Redați sunetele de avertizare",
+  "settingVoiceWakeSoundTitle": "Redați semnalele sonore",
   "@settingVoiceWakeSoundTitle": {
     "context": "Settings > Voice Satellite > Chimes",
     "description": "Translate the visible label or help. Keep Voice Satellite, Kiosk Satellite, Home Assistant, ESPHome, HACS and model names unchanged."
@@ -62505,7 +62505,7 @@
       ]
     }
   },
-  "settingWakeWordBackgroundTitle": "Continuați să ascultați în fundal",
+  "settingWakeWordBackgroundTitle": "Ascultare continuă în fundal",
   "@settingWakeWordBackgroundTitle": {
     "context": "Settings > Voice Satellite",
     "description": "Background listening setting on the Voice Satellite main page.",
@@ -62518,7 +62518,7 @@
       ]
     }
   },
-  "settingWakeWordBackgroundDescription": "Continuați să auziți cuvântul de activare cât timp altă aplicație este în față și reveniți la o detectare. Necesită o notificare permanentă și afișare peste alte aplicații.",
+  "settingWakeWordBackgroundDescription": "Cuvântul de activare este detectat și cât timp altă aplicație este în față, iar aplicația revine la detectare. Necesită o notificare permanentă și afișare peste alte aplicații.",
   "@settingWakeWordBackgroundDescription": {
     "context": "Settings > Voice Satellite",
     "description": "Background listening setting on the Voice Satellite main page.",
@@ -62672,7 +62672,7 @@
     "context": "Settings > Voice Satellite",
     "description": "Translate the visible label or help. Keep Voice Satellite, Kiosk Satellite, Home Assistant, ESPHome, HACS and model names unchanged."
   },
-  "voiceWordMuted": "Sunet dezactivat",
+  "voiceWordMuted": "Microfon dezactivat",
   "@voiceWordMuted": {
     "context": "Settings > Voice Satellite",
     "description": "Translate the visible label or help. Keep Voice Satellite, Kiosk Satellite, Home Assistant, ESPHome, HACS and model names unchanged."
@@ -63540,7 +63540,7 @@
       ]
     }
   },
-  "voiceInstallHelp": "Voice Satellite transformă acest chioșc într-un asistent vocal complet, fără mâini, pentru Home Assistant: detectarea cuvântului de activare, conversații, temporizatoare și anunțuri, direct pe tabloul de bord.\n\nEste disponibil în depozitul implicit HACS. Instalați-l pe instanța Home Assistant, apoi reveniți aici.",
+  "voiceInstallHelp": "Voice Satellite transformă acest chioșc într-un asistent vocal complet, controlat doar prin voce, pentru Home Assistant: detectarea cuvântului de activare, conversații, temporizatoare și anunțuri, direct pe tabloul de bord.\n\nEste disponibil în depozitul implicit HACS. Instalați-l pe instanța Home Assistant, apoi reveniți aici.",
   "@voiceInstallHelp": {
     "context": "Settings > Voice Satellite",
     "description": "Label or help shown on the Voice Satellite main page.",
@@ -64223,7 +64223,7 @@
       ]
     }
   },
-  "settingVoiceMatchPolicyDescriptionChosen": "Persoane alese ignoră televizorul, oaspeții și pe toți ceilalți.",
+  "settingVoiceMatchPolicyDescriptionChosen": "„Persoane alese” ignoră televizorul, oaspeții și pe toți ceilalți.",
   "@settingVoiceMatchPolicyDescriptionChosen": {
     "context": "Settings > Voice Satellite > Ground Control Voice Match",
     "description": "Translate the visible label or help. Keep Voice Match, Voice Satellite, Kiosk Satellite, Home Assistant and ESPHome unchanged.",
@@ -64385,7 +64385,7 @@
       ]
     }
   },
-  "settingVoiceMatchPolicyTitle": "Răspundeți",
+  "settingVoiceMatchPolicyTitle": "Răspunde pentru",
   "@settingVoiceMatchPolicyTitle": {
     "context": "Settings > Voice Satellite > Voice Match",
     "description": "Translate the visible label or help. Keep Voice Match, Voice Satellite, Kiosk Satellite, Home Assistant and ESPHome unchanged.",
@@ -64437,7 +64437,7 @@
       ]
     }
   },
-  "voiceMatchOptionAnyone": "Oricui",
+  "voiceMatchOptionAnyone": "Oricine",
   "@voiceMatchOptionAnyone": {
     "context": "Settings > Voice Satellite > Voice Match",
     "description": "Translate the visible label or help. Keep Voice Match, Voice Satellite, Kiosk Satellite, Home Assistant and ESPHome unchanged.",
@@ -64450,7 +64450,7 @@
       ]
     }
   },
-  "voiceMatchOptionQuiet": "Rămâneți silențios",
+  "voiceMatchOptionQuiet": "Rămâne silențios",
   "@voiceMatchOptionQuiet": {
     "context": "Settings > Voice Satellite > Voice Match",
     "description": "Translate the visible label or help. Keep Voice Match, Voice Satellite, Kiosk Satellite, Home Assistant and ESPHome unchanged.",
@@ -64879,7 +64879,7 @@
       ]
     }
   },
-  "voiceNoiseGateHelp": "Omiteți inferența locală a cuvântului de activare cât timp camera este liniștită, economisind procesor.",
+  "voiceNoiseGateHelp": "Omiteți inferența locală a cuvântului de activare cât timp încăperea este liniștită, economisind procesor.",
   "@voiceNoiseGateHelp": {
     "context": "Settings > Voice Satellite > Wake Word",
     "description": "Translate the visible label or help. Keep model names and technical identifiers unchanged.",
@@ -65071,7 +65071,7 @@
       ]
     }
   },
-  "voiceWakeWordResumeTimeoutSecondsDescription": "Autoreparare: reluați ascultarea dacă pagina nu apelează niciodată setWakeWordActive(true) după un transfer. Așteaptă cât timp o interacțiune vocală încă transmite audio, astfel încât o interacțiune lungă nu este niciodată întreruptă.",
+  "voiceWakeWordResumeTimeoutSecondsDescription": "Autoreparare: ascultarea se reia dacă pagina nu apelează niciodată setWakeWordActive(true) după un transfer. Așteaptă cât timp o interacțiune vocală încă transmite audio, astfel încât o interacțiune lungă nu este niciodată întreruptă.",
   "@voiceWakeWordResumeTimeoutSecondsDescription": {
     "context": "Settings > Voice Satellite > Wake Word",
     "description": "Translate the visible label or help. Keep model names and technical identifiers unchanged.",
@@ -65384,7 +65384,7 @@
     "context": "Settings > Voice Satellite > Wake Word",
     "description": "Translate the visible label or help. Keep Voice Satellite, Kiosk Satellite, Home Assistant, ESPHome, HACS and model names unchanged."
   },
-  "settingVoiceNoiseGateDescription": "Omiteți inferența cuvântului de activare cât timp camera este liniștită, economisind procesor.",
+  "settingVoiceNoiseGateDescription": "Omiteți inferența cuvântului de activare cât timp încăperea este liniștită, economisind procesor.",
   "@settingVoiceNoiseGateDescription": {
     "context": "Settings > Voice Satellite > Wake Word",
     "description": "Translate the visible label or help. Keep Voice Satellite, Kiosk Satellite, Home Assistant, ESPHome, HACS and model names unchanged."
@@ -65833,7 +65833,7 @@
       ]
     }
   },
-  "settingAutoReloadOnErrorDescription": "Recuperați-vă automat după erorile paginii și blocările aplicației.",
+  "settingAutoReloadOnErrorDescription": "Recuperare automată după erorile paginii și blocările aplicației.",
   "@settingAutoReloadOnErrorDescription": {
     "context": "Settings > Web Browsing > Auto-reload on error",
     "description": "Help below this setting.",
@@ -66127,7 +66127,7 @@
       ]
     }
   },
-  "urlFilterIntroSub": "Linkurile sau paginile care corespund unei reguli Blocați nu se încarcă. Adăugați o regulă Permiteți doar pentru a încărca doar paginile care îi corespund.",
+  "urlFilterIntroSub": "Linkurile sau paginile care corespund unei reguli „Blocați” nu se încarcă. Adăugați o regulă „Permiteți doar” pentru a încărca doar paginile care îi corespund.",
   "@urlFilterIntroSub": {
     "context": "Settings:Web Browsing:URL Filter",
     "description": "Text under the URL Filter intro headline. Block and Allow only are the two choices of a rule's Action field.",
@@ -66309,7 +66309,7 @@
       ]
     }
   },
-  "urlFilterActionAllowHint": "Acolo unde se aplică această regulă, se încarcă doar paginile care corespund unei reguli Permiteți doar. Conectarea la Home Assistant și tabloul de bord de pornire se încarcă întotdeauna.",
+  "urlFilterActionAllowHint": "Acolo unde se aplică această regulă, se încarcă doar paginile care corespund unei reguli „Permiteți doar”. Conectarea la Home Assistant și tabloul de bord de pornire se încarcă întotdeauna.",
   "@urlFilterActionAllowHint": {
     "context": "Settings:Web Browsing:URL Filter",
     "description": "Help under the Action field when Allow only is picked.",
@@ -67457,7 +67457,7 @@
     "context": "First-time setup:Welcome",
     "description": "Remote administration switch label on the device."
   },
-  "setupEnableRemoteHelp": "Continuați să gestionați acest chioșc dintr-un browser web după configurare, unde lipirea tokenului de acces Home Assistant este mult mai ușoară.",
+  "setupEnableRemoteHelp": "Puteți gestiona în continuare acest chioșc dintr-un browser web după configurare, unde lipirea tokenului de acces Home Assistant este mult mai ușoară.",
   "@setupEnableRemoteHelp": {
     "context": "First-time setup:Welcome",
     "description": "Help below the remote administration switch."
@@ -67555,7 +67555,7 @@
       ]
     }
   },
-  "intercomBuiltinChime": "Sunet de avertizare integrat",
+  "intercomBuiltinChime": "Semnal sonor integrat",
   "@intercomBuiltinChime": {
     "context": "Shared sound file picker",
     "description": "Label or guidance in this section.",
@@ -67851,7 +67851,7 @@
       ]
     }
   },
-  "voiceMatchEnrollTipWalk": "Plimbați-vă încet prin cameră",
+  "voiceMatchEnrollTipWalk": "Plimbați-vă încet prin încăpere",
   "@voiceMatchEnrollTipWalk": {
     "context": "Voice Match enrollment screen",
     "description": "Shown full screen on the kiosk while a person reads aloud to enroll their voice in Voice Match. Keep Voice Match unchanged.",
@@ -68421,7 +68421,7 @@
       ]
     }
   },
-  "voiceTimersShareEmpty": "Nu s-au găsit alte chioșcuri. Activați administrarea la distanță și Găsiți alte chioșcuri pe fiecare.",
+  "voiceTimersShareEmpty": "Nu s-au găsit alte chioșcuri. Activați administrarea la distanță și „Găsiți alte chioșcuri” pe fiecare.",
   "@voiceTimersShareEmpty": {
     "context": "Settings > Voice Satellite > Timers > Share with",
     "description": "Shown in the Share with picker when no other kiosk is on the network list.",
