@@ -37,7 +37,28 @@ moves from "Waiting to go upstream" to "Merged upstream".
 Each entry here says what the feature does, why it stays in this fork, how to turn it on, and which
 files it touches, so it can be carried across upstream updates.
 
-- Nothing at the moment.
+- **Romanian** (`fork/romanian`). A complete Romanian (`ro`) catalog, all 5,519 messages, shown as
+  Română in Settings > Device > User Interface > Language. It is fork-only for now because upstream
+  takes new languages only through `jxlarrea/kiosk-satellite-localization`, as one complete PR that a
+  fluent human has checked message by message, with AI assistance disclosed and the contributor
+  agreement accepted. The text is an AI draft awaiting that review.
+  - Source of the text: the `ro` branch of a local checkout of `kiosk-satellite-localization` beside
+    this repository (`translations/ro/*.arb`, `metadata/languages.json`). Edit translations there,
+    never in the generated files here.
+  - Wiring: `python3 app/tool/localization.py generate --preview-repo ../kiosk-satellite-localization
+    --preview-locale ro`, then commit the generated files. `flutter gen-l10n` (run by any `flutter
+    build`) adds `app/lib/l10n/generated/ui_strings_ro.dart`.
+  - Files touched (all generated): `app/l10n/effective/ui_ro.arb`,
+    `app/android/app/src/main/res/values-b+ro/ks_localization.xml`,
+    `app/android/app/src/main/res/values/ks_localization.xml` (language list),
+    `app/lib/l10n/generated/language_codes.dart`, `app/remote-ui/static/catalogs.js`.
+  - Carrying it across upstream updates: after merging a new `main`, export the new English source into
+    the localization checkout (`localization.py export --app app --repo ../kiosk-satellite-localization`),
+    translate the new or changed messages on its `ro` branch, and run the preview `generate` above
+    again. Generate refuses to run while the two English sources differ.
+  - Going upstream: open an issue in the localization repository, review every message, then a PR from
+    the `ro` branch following its `docs/TRANSLATING.md`. Upstream does its own app import, so nothing
+    from this branch goes to the app repository.
 
 ## Planned
 
