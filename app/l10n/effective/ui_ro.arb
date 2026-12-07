@@ -1626,7 +1626,7 @@
       }
     }
   },
-  "calendarTimeRange": "{start} - {end}",
+  "calendarTimeRange": "{start} până la {end}",
   "@calendarTimeRange": {
     "context": "Calendar",
     "description": "An event's start and end time.",
@@ -5499,7 +5499,7 @@
       ]
     }
   },
-  "fleetKiosksFindEachOtherThroughItTurnOnRemote": "Chioșcurile se găsesc între ele prin aceasta. Activați „Gestionare la distanță” și „Găsiți alte chioșcuri” în secțiunea Dispozitiv, apoi reveniți.",
+  "fleetKiosksFindEachOtherThroughItTurnOnRemote": "Chioșcurile se găsesc între ele prin aceasta. Activați „Gestionare la distanță” și „Găsirea altor chioșcuri” în secțiunea Dispozitiv, apoi reveniți.",
   "@fleetKiosksFindEachOtherThroughItTurnOnRemote": {
     "context": "Settings > Fleet Management",
     "description": "Visible label, help or status in this section.",
@@ -7080,7 +7080,7 @@
       ]
     }
   },
-  "fleetErrorTheRemoteAdminAndFindOtherKiosksMustBeOn": "Administrarea la distanță și „Găsiți alte chioșcuri” trebuie să fie activate",
+  "fleetErrorTheRemoteAdminAndFindOtherKiosksMustBeOn": "Administrarea la distanță și „Găsirea altor chioșcuri” trebuie să fie activate",
   "@fleetErrorTheRemoteAdminAndFindOtherKiosksMustBeOn": {
     "context": "Settings > Fleet Management > command result or follower status",
     "description": "Reason a fleet action failed or a kiosk update was skipped.",
@@ -11441,7 +11441,7 @@
       ]
     }
   },
-  "intercomNeedsDiscovery": "interfonul necesită administrarea la distanță și „Găsiți alte chioșcuri”",
+  "intercomNeedsDiscovery": "interfonul necesită administrarea la distanță și „Găsirea altor chioșcuri”",
   "@intercomNeedsDiscovery": {
     "context": "Intercom command errors",
     "description": "Label or guidance in this section.",
@@ -12543,7 +12543,7 @@
       ]
     }
   },
-  "settingLibrarySquareArtworkDescription": "Afișați artiștii în dale pătrate, ca albumele și playlisturile.",
+  "settingLibrarySquareArtworkDescription": "Afișează artiștii în dale pătrate, ca albumele și playlisturile.",
   "@settingLibrarySquareArtworkDescription": {
     "context": "Music Library",
     "description": "Setting description.",
@@ -12582,7 +12582,7 @@
       ]
     }
   },
-  "settingLibrarySourcePickerTitle": "Afișați selectarea sursei",
+  "settingLibrarySourcePickerTitle": "Afișarea selectorului de sursă",
   "@settingLibrarySourcePickerTitle": {
     "context": "Music Library",
     "description": "Setting label: show the picker in the library that switches between Music Assistant, Home Assistant and Sonos.",
@@ -12595,7 +12595,7 @@
       ]
     }
   },
-  "settingLibrarySourcePickerDescription": "Afișați selectorul de sursă în bibliotecă. Dezactivați pentru a menține biblioteca pe sursa setată mai sus.",
+  "settingLibrarySourcePickerDescription": "Afișează selectorul de sursă în bibliotecă. Dezactivați pentru a menține biblioteca pe sursa setată mai sus.",
   "@settingLibrarySourcePickerDescription": {
     "context": "Music Library",
     "description": "Setting description. 'The source set above' is the Source setting earlier on the same page.",
@@ -12608,7 +12608,7 @@
       ]
     }
   },
-  "settingLibrarySpeakerPillDescription": "Afișați selectorul de difuzor în partea de sus a bibliotecii.",
+  "settingLibrarySpeakerPillDescription": "Afișează selectorul de difuzor în partea de sus a bibliotecii.",
   "@settingLibrarySpeakerPillDescription": {
     "context": "Music Library",
     "description": "Setting description for Show speaker selection pill on the Music Library page: the pill that opens the Speakers sheet, where music plays.",
@@ -13291,7 +13291,7 @@
       }
     }
   },
-  "settingKioskAllowMusicLibraryDescription": "Răsfoiți muzica și redați-o pe un difuzor.",
+  "settingKioskAllowMusicLibraryDescription": "Permite răsfoirea muzicii și redarea ei pe un difuzor.",
   "@settingKioskAllowMusicLibraryDescription": {
     "context": "Music Library",
     "description": "Allowed Actions switch description.",
@@ -13330,7 +13330,7 @@
       ]
     }
   },
-  "settingLibraryNowPlayingButtonTitle": "Afișați în „Redare în curs”",
+  "settingLibraryNowPlayingButtonTitle": "Afișare în vizualizarea „Redare în curs”",
   "@settingLibraryNowPlayingButtonTitle": {
     "context": "Music Library",
     "description": "Setting label: the Music Library button on the Now Playing view.",
@@ -13343,7 +13343,7 @@
       ]
     }
   },
-  "settingLibraryNowPlayingButtonDescription": "Adăugați un buton „Bibliotecă muzicală” lângă butonul de închidere.",
+  "settingLibraryNowPlayingButtonDescription": "Adaugă un buton „Bibliotecă muzicală” lângă butonul de închidere.",
   "@settingLibraryNowPlayingButtonDescription": {
     "context": "Music Library",
     "description": "Setting description. The close button is the one on the Now Playing view.",
@@ -14732,7 +14732,7 @@
       ]
     }
   },
-  "pluginEnablePlugins": "Activați pluginurile",
+  "pluginEnablePlugins": "Activarea pluginurilor",
   "@pluginEnablePlugins": {
     "context": "Settings > Plugin Manager",
     "description": "Visible label, help or status in this section.",
@@ -14836,7 +14836,7 @@
       ]
     }
   },
-  "pluginEnablePluginsToRunThisPlugin": "Activați setarea „Activați pluginurile” pentru a rula acest plugin.",
+  "pluginEnablePluginsToRunThisPlugin": "Activați „Activarea pluginurilor” pentru a rula acest plugin.",
   "@pluginEnablePluginsToRunThisPlugin": {
     "context": "Settings > Plugin Manager",
     "description": "Visible label, help or status in this section.",
@@ -15711,7 +15711,7 @@
       ]
     }
   },
-  "pluginTurnOnEnablePluginsToInstall": "Activați setarea „Activați pluginurile” pentru a instala acest plugin.",
+  "pluginTurnOnEnablePluginsToInstall": "Activați „Activarea pluginurilor” pentru a instala acest plugin.",
   "@pluginTurnOnEnablePluginsToInstall": {
     "context": "Remote admin > Plugin Manager > install link",
     "description": "Visible label, help or status in this section.",
@@ -17767,7 +17767,7 @@
       ]
     }
   },
-  "remoteDisableHelp": "AVERTISMENT: Nu veți mai putea accesa această pagină. Pentru a o reactiva, folosiți dispozitivul sau comutatorul „Gestionare la distanță” din Home Assistant.",
+  "remoteDisableHelp": "AVERTISMENT: Nu veți mai putea accesa această pagină. Pentru a o reactiva, folosiți dispozitivul sau comutatorul „Remote management” din Home Assistant.",
   "@remoteDisableHelp": {
     "context": "Remote admin > Device > Remote management, or any copy button",
     "description": "Translate the visible message. Keep placeholders and any technical names unchanged.",
@@ -19584,7 +19584,7 @@
       ]
     }
   },
-  "settingKioskAllowAlarmsDescription": "Setați și gestionați alarme din meniul chioșcului.",
+  "settingKioskAllowAlarmsDescription": "Setează și gestionează alarme din meniul chioșcului.",
   "@settingKioskAllowAlarmsDescription": {
     "context": "Settings > Kiosk Mode > Allowed Actions",
     "description": "Setting description.",
@@ -19597,7 +19597,7 @@
       ]
     }
   },
-  "settingScreensaverClockAlarmTakeoverTitle": "Permiteți alarmelor să preia ecranul",
+  "settingScreensaverClockAlarmTakeoverTitle": "Preluarea ecranului de către alarme",
   "@settingScreensaverClockAlarmTakeoverTitle": {
     "context": "Settings > Screensaver > Clock screensaver",
     "description": "Setting label.",
@@ -19623,7 +19623,7 @@
       ]
     }
   },
-  "settingScreensaverWeatherAlarmTakeoverTitle": "Permiteți alarmelor să preia ecranul",
+  "settingScreensaverWeatherAlarmTakeoverTitle": "Preluarea ecranului de către alarme",
   "@settingScreensaverWeatherAlarmTakeoverTitle": {
     "context": "Settings > Screensaver > Weather Mood screensaver",
     "description": "Setting label.",
@@ -19753,7 +19753,7 @@
       ]
     }
   },
-  "settingAlarmsSilenceAfterMinutesTitle": "Oprire sunet după",
+  "settingAlarmsSilenceAfterMinutesTitle": "Oprirea sunetului după",
   "@settingAlarmsSilenceAfterMinutesTitle": {
     "context": "Settings > Alarms",
     "description": "Setting label.",
@@ -20088,7 +20088,7 @@
       ]
     }
   },
-  "settingLauncherEnabledTitle": "Activați Lansatorul de aplicații",
+  "settingLauncherEnabledTitle": "Activarea lansatorului de aplicații",
   "@settingLauncherEnabledTitle": {
     "context": "Settings > App Launcher",
     "description": "Setting label.",
@@ -20101,7 +20101,7 @@
       ]
     }
   },
-  "settingLauncherEnabledDescription": "Deschideți din chioșc un set ales de aplicații instalate.",
+  "settingLauncherEnabledDescription": "Deschide din chioșc un set ales de aplicații instalate.",
   "@settingLauncherEnabledDescription": {
     "context": "Settings > App Launcher",
     "description": "Help below this setting.",
@@ -20400,7 +20400,7 @@
       ]
     }
   },
-  "settingCalendarAllowEditTitle": "Permiteți adăugarea și editarea evenimentelor",
+  "settingCalendarAllowEditTitle": "Permiterea adăugării și editării evenimentelor",
   "@settingCalendarAllowEditTitle": {
     "context": "Settings > Calendar > Editing",
     "description": "Setting label.",
@@ -20426,7 +20426,7 @@
       ]
     }
   },
-  "settingCalendarAllowDeleteTitle": "Permiteți ștergerea evenimentelor",
+  "settingCalendarAllowDeleteTitle": "Permiterea ștergerii evenimentelor",
   "@settingCalendarAllowDeleteTitle": {
     "context": "Settings > Calendar > Editing",
     "description": "Setting label.",
@@ -20491,7 +20491,7 @@
       ]
     }
   },
-  "settingKioskAllowCalendarDescription": "Deschideți calendarul familiei din meniul chioșcului.",
+  "settingKioskAllowCalendarDescription": "Deschide calendarul familiei din meniul chioșcului.",
   "@settingKioskAllowCalendarDescription": {
     "context": "Settings > Kiosk Mode > Allowed Actions",
     "description": "Setting description.",
@@ -20634,7 +20634,7 @@
       ]
     }
   },
-  "settingCalendarFaceFocusTitle": "Evidențiați persoana de la chioșc",
+  "settingCalendarFaceFocusTitle": "Evidențierea persoanei de la chioșc",
   "@settingCalendarFaceFocusTitle": {
     "context": "Settings > Calendar > Ground Control Vision Match",
     "description": "Setting label: the calendar puts the person Face Recognition names at the kiosk first.",
@@ -20660,7 +20660,7 @@
       ]
     }
   },
-  "settingCameraEnabledTitle": "Activați camera",
+  "settingCameraEnabledTitle": "Activarea camerei",
   "@settingCameraEnabledTitle": {
     "context": "Settings > Camera",
     "description": "Setting label.",
@@ -20725,7 +20725,7 @@
       ]
     }
   },
-  "settingCameraRotationDescription": "Rotiți imaginea camerei dacă apare culcată sau cu susul în jos.",
+  "settingCameraRotationDescription": "Rotește imaginea camerei dacă apare culcată sau cu susul în jos.",
   "@settingCameraRotationDescription": {
     "context": "Settings > Camera",
     "description": "Help below this setting.",
@@ -20816,7 +20816,7 @@
       ]
     }
   },
-  "settingCameraDisableDetectionSnapshotsTitle": "Dezactivați capturile la detectare",
+  "settingCameraDisableDetectionSnapshotsTitle": "Dezactivarea capturilor la detectare",
   "@settingCameraDisableDetectionSnapshotsTitle": {
     "context": "Settings > Camera",
     "description": "Setting label.",
@@ -20959,7 +20959,7 @@
       ]
     }
   },
-  "settingCameraFlashlightTitle": "Porniți lanterna",
+  "settingCameraFlashlightTitle": "Pornirea lanternei",
   "@settingCameraFlashlightTitle": {
     "context": "Settings > Camera > Flashlight",
     "description": "Setting label.",
@@ -20972,7 +20972,7 @@
       ]
     }
   },
-  "settingCameraFlashlightDescription": "Folosiți blițul camerei ca lumină continuă.",
+  "settingCameraFlashlightDescription": "Folosește blițul camerei ca lumină continuă.",
   "@settingCameraFlashlightDescription": {
     "context": "Settings > Camera > Flashlight",
     "description": "Help below this setting.",
@@ -20998,7 +20998,7 @@
       ]
     }
   },
-  "settingMotionSensorDescription": "Expuneți mișcarea ca senzor Home Assistant. AVERTISMENT: Menține camera pornită permanent, chiar și cu ecranul oprit.",
+  "settingMotionSensorDescription": "Expune mișcarea ca senzor Home Assistant. AVERTISMENT: Menține camera pornită permanent, chiar și cu ecranul oprit.",
   "@settingMotionSensorDescription": {
     "context": "Settings > Camera > Motion Sensor",
     "description": "Help below this setting.",
@@ -21076,7 +21076,7 @@
       ]
     }
   },
-  "settingMotionStartDelayDescription": "Ignorați mișcarea pentru acest interval după pornirea camerei, pentru dispozitivele a căror cameră se mișcă fizic la deschidere.",
+  "settingMotionStartDelayDescription": "Ignoră mișcarea pentru acest interval după pornirea camerei, pentru dispozitivele a căror cameră se mișcă fizic la deschidere.",
   "@settingMotionStartDelayDescription": {
     "context": "Settings > Camera > Motion Sensor",
     "description": "Help below this setting.",
@@ -21245,7 +21245,7 @@
       ]
     }
   },
-  "settingPersonSensorTitle": "Activați senzorul de persoane",
+  "settingPersonSensorTitle": "Activarea senzorului de persoane",
   "@settingPersonSensorTitle": {
     "context": "Settings > Camera > Person Sensor",
     "description": "Setting label.",
@@ -21258,7 +21258,7 @@
       ]
     }
   },
-  "settingPersonSensorDescription": "Expuneți senzorul de persoane al dispozitivului în Home Assistant ca senzor de ocupare. Necesită permisiunea „Acces la jurnale” de mai jos.",
+  "settingPersonSensorDescription": "Expune senzorul de persoane al dispozitivului în Home Assistant ca senzor de ocupare. Necesită permisiunea „Acces la jurnale” de mai jos.",
   "@settingPersonSensorDescription": {
     "context": "Settings > Camera > Person Sensor",
     "description": "Help below this setting.",
@@ -22082,7 +22082,7 @@
       ]
     }
   },
-  "settingCameraRtspEnabledTitle": "Activați transmisia camerei",
+  "settingCameraRtspEnabledTitle": "Activarea transmisiei camerei",
   "@settingCameraRtspEnabledTitle": {
     "context": "Settings > Camera > RTSP & ONVIF Streaming",
     "description": "Setting label.",
@@ -22095,7 +22095,7 @@
       ]
     }
   },
-  "settingCameraRtspEnabledDescription": "Partajați video H.264 cu clienți RTSP sau ONVIF. Codificarea video rulează doar cât timp este conectat un spectator. Se preferă codificarea hardware, cu revenire la cea software când este nevoie. Folosește camera selectată în setările „Cameră”.",
+  "settingCameraRtspEnabledDescription": "Partajează video H.264 cu clienți RTSP sau ONVIF. Codificarea video rulează doar cât timp este conectat un spectator. Se preferă codificarea hardware, cu revenire la cea software când este nevoie. Folosește camera selectată în setările „Cameră”.",
   "@settingCameraRtspEnabledDescription": {
     "context": "Settings > Camera > RTSP & ONVIF Streaming",
     "description": "Help below this setting.",
@@ -22225,7 +22225,7 @@
       ]
     }
   },
-  "settingCameraRtspAnalysisDescription": "Păstrați disponibile detectarea mișcării, detectarea fețelor și gesturile cu mâna cât timp sunt conectați spectatori. Dezactivarea poate permite rezoluții mai mari. Capturile folosesc atunci cadre video la rezoluția de transmisie.",
+  "settingCameraRtspAnalysisDescription": "Păstrează disponibile detectarea mișcării, detectarea fețelor și gesturile cu mâna cât timp sunt conectați spectatori. Dezactivarea poate permite rezoluții mai mari. Capturile folosesc atunci cadre video la rezoluția de transmisie.",
   "@settingCameraRtspAnalysisDescription": {
     "context": "Settings > Camera > RTSP & ONVIF Streaming",
     "description": "Help below this setting.",
@@ -22290,7 +22290,7 @@
       ]
     }
   },
-  "settingCameraRtspAudioTitle": "Includeți audio de la microfon",
+  "settingCameraRtspAudioTitle": "Includerea sunetului de la microfon",
   "@settingCameraRtspAudioTitle": {
     "context": "Settings > Camera > RTSP & ONVIF Streaming",
     "description": "Setting label.",
@@ -22303,7 +22303,7 @@
       ]
     }
   },
-  "settingCameraRtspAudioDescription": "Includeți audio de la microfon în fluxul camerei. Folosește setările microfonului. AVERTISMENT: Utilizare crescută a procesorului.",
+  "settingCameraRtspAudioDescription": "Include sunetul de la microfon în fluxul camerei. Folosește setările microfonului. AVERTISMENT: Utilizare crescută a procesorului.",
   "@settingCameraRtspAudioDescription": {
     "context": "Settings > Camera > RTSP & ONVIF Streaming",
     "description": "Help below this setting.",
@@ -22316,7 +22316,7 @@
       ]
     }
   },
-  "settingCameraRtspAuthTitle": "Solicitați autentificare",
+  "settingCameraRtspAuthTitle": "Solicitarea autentificării",
   "@settingCameraRtspAuthTitle": {
     "context": "Settings > Camera > RTSP & ONVIF Streaming",
     "description": "Setting label.",
@@ -22329,7 +22329,7 @@
       ]
     }
   },
-  "settingCameraRtspAuthDescription": "Solicitați un nume de utilizator și o parolă pentru a vedea fluxul. Autentificarea nu activează criptarea.",
+  "settingCameraRtspAuthDescription": "Solicită un nume de utilizator și o parolă pentru a vedea fluxul. Autentificarea nu activează criptarea.",
   "@settingCameraRtspAuthDescription": {
     "context": "Settings > Camera > RTSP & ONVIF Streaming",
     "description": "Help below this setting.",
@@ -22607,7 +22607,7 @@
       ]
     }
   },
-  "settingCameraOnvifEventsTitle": "Trimiteți evenimente de mișcare",
+  "settingCameraOnvifEventsTitle": "Trimiterea evenimentelor de mișcare",
   "@settingCameraOnvifEventsTitle": {
     "context": "Settings > Camera > RTSP & ONVIF Streaming > Motion Events",
     "description": "Setting label.",
@@ -22620,7 +22620,7 @@
       ]
     }
   },
-  "settingCameraOnvifEventsDescription": "Anunțați clienții ONVIF, cum ar fi NVR-urile, când este detectată mișcare.",
+  "settingCameraOnvifEventsDescription": "Anunță clienții ONVIF, cum ar fi NVR-urile, când este detectată mișcare.",
   "@settingCameraOnvifEventsDescription": {
     "context": "Settings > Camera > RTSP & ONVIF Streaming > Motion Events",
     "description": "Help below this setting.",
@@ -22750,7 +22750,7 @@
       ]
     }
   },
-  "settingCameraRtspDateTimeTitle": "Afișați data și ora",
+  "settingCameraRtspDateTimeTitle": "Afișarea datei și orei",
   "@settingCameraRtspDateTimeTitle": {
     "context": "Settings > Camera > RTSP & ONVIF Streaming > Overlays",
     "description": "Setting label.",
@@ -22763,7 +22763,7 @@
       ]
     }
   },
-  "settingCameraRtspDateTimeDescription": "Afișați data și ora dispozitivului în colțul din stânga sus al videoclipului, folosind formatul său de dată și setarea de 12/24 de ore.",
+  "settingCameraRtspDateTimeDescription": "Afișează data și ora dispozitivului în colțul din stânga sus al videoclipului, folosind formatul său de dată și setarea de 12/24 de ore.",
   "@settingCameraRtspDateTimeDescription": {
     "context": "Settings > Camera > RTSP & ONVIF Streaming > Overlays",
     "description": "Help for the setting.",
@@ -22789,7 +22789,7 @@
       ]
     }
   },
-  "settingCameraRtspDateTimeBackgroundDescription": "Adăugați un fundal negru în spatele datei și orei pentru vizibilitate.",
+  "settingCameraRtspDateTimeBackgroundDescription": "Adaugă un fundal negru în spatele datei și orei pentru vizibilitate.",
   "@settingCameraRtspDateTimeBackgroundDescription": {
     "context": "Settings > Camera > RTSP & ONVIF Streaming > Overlays",
     "description": "Help for the setting.",
@@ -22802,7 +22802,7 @@
       ]
     }
   },
-  "settingCameraRtspTlsTitle": "Criptați fluxul",
+  "settingCameraRtspTlsTitle": "Criptarea fluxului",
   "@settingCameraRtspTlsTitle": {
     "context": "Settings:Camera:RTSP & ONVIF Streaming",
     "description": "TLS encryption setting, certificate action or help text.",
@@ -22815,7 +22815,7 @@
       ]
     }
   },
-  "settingCameraRtspTlsDescription": "Folosiți TLS pentru a cripta video și audio. Necesită un client compatibil.",
+  "settingCameraRtspTlsDescription": "Folosește TLS pentru a cripta video și audio. Necesită un client compatibil.",
   "@settingCameraRtspTlsDescription": {
     "context": "Settings:Camera:RTSP & ONVIF Streaming",
     "description": "TLS encryption setting, certificate action or help text.",
@@ -23295,7 +23295,7 @@
       }
     }
   },
-  "settingCameraAllowH265Title": "Permiteți fluxuri H.265",
+  "settingCameraAllowH265Title": "Permiterea fluxurilor H.265",
   "@settingCameraAllowH265Title": {
     "context": "Settings > Camera Streams > Playback",
     "description": "Setting label.",
@@ -23308,7 +23308,7 @@
       ]
     }
   },
-  "settingCameraAllowH265Description": "Redați fluxurile H.265 ale camerelor așa cum sunt. Un dispozitiv care nu poate decoda H.265 afișează în schimb o imagine goală.",
+  "settingCameraAllowH265Description": "Redă fluxurile H.265 ale camerelor așa cum sunt. Un dispozitiv care nu poate decoda H.265 afișează în schimb o imagine goală.",
   "@settingCameraAllowH265Description": {
     "context": "Settings > Camera Streams > Playback",
     "description": "Help below this setting.",
@@ -23321,7 +23321,7 @@
       ]
     }
   },
-  "settingCameraPreferHlsTitle": "Preferați HLS în locul WebRTC",
+  "settingCameraPreferHlsTitle": "Preferarea HLS în locul WebRTC",
   "@settingCameraPreferHlsTitle": {
     "context": "Settings > Camera Streams > Playback",
     "description": "Setting label.",
@@ -23347,7 +23347,7 @@
       ]
     }
   },
-  "settingCameraSnapshotWhileConnectingTitle": "Afișați o captură în timpul conectării",
+  "settingCameraSnapshotWhileConnectingTitle": "Afișarea unei capturi în timpul conectării",
   "@settingCameraSnapshotWhileConnectingTitle": {
     "context": "Settings > Camera Streams > Playback",
     "description": "Setting label.",
@@ -23360,7 +23360,7 @@
       ]
     }
   },
-  "settingCameraSnapshotWhileConnectingDescription": "Afișați o imagine statică până pornește fluxul live.",
+  "settingCameraSnapshotWhileConnectingDescription": "Afișează o imagine statică până pornește fluxul live.",
   "@settingCameraSnapshotWhileConnectingDescription": {
     "context": "Settings > Camera Streams > Playback",
     "description": "Help below this setting.",
@@ -23386,7 +23386,7 @@
       ]
     }
   },
-  "settingCameraSingleAudioDescription": "Redați sunetul camerei când pe ecran este o singură cameră. Grilele cu mai multe camere rămân fără sunet.",
+  "settingCameraSingleAudioDescription": "Redă sunetul camerei când pe ecran este o singură cameră. Grilele cu mai multe camere rămân fără sunet.",
   "@settingCameraSingleAudioDescription": {
     "context": "Settings > Camera Streams > Playback",
     "description": "Help below this setting.",
@@ -23412,7 +23412,7 @@
       ]
     }
   },
-  "settingCameraPinchZoomDescription": "Măriți imaginea cu două degete când pe ecran este o singură cameră. Trageți pentru a vă deplasa, atingeți de două ori pentru a reseta.",
+  "settingCameraPinchZoomDescription": "Imaginea se mărește cu două degete când pe ecran este o singură cameră. Trageți pentru a vă deplasa, atingeți de două ori pentru a reseta.",
   "@settingCameraPinchZoomDescription": {
     "context": "Settings > Camera Streams > Playback",
     "description": "Help below this setting.",
@@ -24628,7 +24628,7 @@
       ]
     }
   },
-  "settingAnalyticsDiagnosticsDescription": "Trimiteți rapoarte de blocare când apar erori neașteptate.",
+  "settingAnalyticsDiagnosticsDescription": "Trimite rapoarte de blocare când apar erori neașteptate.",
   "@settingAnalyticsDiagnosticsDescription": {
     "context": "Settings:Device:Kiosk Satellite Analytics",
     "description": "Help below the setting.",
@@ -26313,7 +26313,7 @@
       ]
     }
   },
-  "deviceUsageAccessHeld": "Senzorul „Aplicație în prim-plan” poate numi orice aplicație de pe ecran.",
+  "deviceUsageAccessHeld": "Senzorul „Foreground app” poate numi orice aplicație de pe ecran.",
   "@deviceUsageAccessHeld": {
     "context": "Settings:Device:Permissions Manager",
     "description": "Label or explanation on this Device settings page.",
@@ -26599,7 +26599,7 @@
       ]
     }
   },
-  "deviceUsageIdle": "Permite senzorului „Aplicație în prim-plan” să numească și alte aplicații decât Kiosk Satellite.",
+  "deviceUsageIdle": "Permite senzorului „Foreground app” să numească și alte aplicații decât Kiosk Satellite.",
   "@deviceUsageIdle": {
     "context": "Settings:Device:Permissions Manager",
     "description": "Label or explanation on this Device settings page.",
@@ -26861,7 +26861,7 @@
       ]
     }
   },
-  "settingRemoteFleetDiscoveryTitle": "Găsiți alte chioșcuri",
+  "settingRemoteFleetDiscoveryTitle": "Găsirea altor chioșcuri",
   "@settingRemoteFleetDiscoveryTitle": {
     "context": "Settings:Device:Remote Administration",
     "description": "Setting label.",
@@ -27066,7 +27066,7 @@
       }
     }
   },
-  "settingRemoteTlsTitle": "Folosiți HTTPS",
+  "settingRemoteTlsTitle": "Folosirea HTTPS",
   "@settingRemoteTlsTitle": {
     "context": "Settings:Device:Remote Administration",
     "description": "TLS encryption setting, certificate action or help text.",
@@ -27092,7 +27092,7 @@
       ]
     }
   },
-  "settingServiceCpuAwakeTitle": "Mențineți procesorul activ cu ecranul oprit",
+  "settingServiceCpuAwakeTitle": "Menținerea procesorului activ cu ecranul oprit",
   "@settingServiceCpuAwakeTitle": {
     "context": "Settings:Device:Kiosk Satellite Service",
     "description": "Setting label.",
@@ -27754,7 +27754,7 @@
       }
     }
   },
-  "settingShizukuInstallUpdatesTitle": "Instalare actualizări prin Shizuku",
+  "settingShizukuInstallUpdatesTitle": "Instalarea actualizărilor prin Shizuku",
   "@settingShizukuInstallUpdatesTitle": {
     "context": "Settings:Device:Shizuku",
     "description": "Setting label.",
@@ -30028,7 +30028,7 @@
       ]
     }
   },
-  "settingUiToastsHiddenTitle": "Afișați notificările toast de sistem",
+  "settingUiToastsHiddenTitle": "Afișarea notificărilor toast de sistem",
   "@settingUiToastsHiddenTitle": {
     "context": "Settings:Device:User Interface",
     "description": "Setting label.",
@@ -30288,7 +30288,7 @@
       ]
     }
   },
-  "settingShowInKioskMenuTitle": "Afișați în meniul chioșcului",
+  "settingShowInKioskMenuTitle": "Afișare în meniul chioșcului",
   "@settingShowInKioskMenuTitle": {
     "context": "Settings",
     "description": "Label of a row on a feature's page that opens Device > User Interface > Drawer menu items, where the feature's kiosk menu entry is turned on or off.",
@@ -30309,7 +30309,7 @@
       ]
     }
   },
-  "settingDlnaEnabledTitle": "Activați playerul DLNA",
+  "settingDlnaEnabledTitle": "Activarea playerului DLNA",
   "@settingDlnaEnabledTitle": {
     "context": "Settings > DLNA Renderer",
     "description": "Setting label.",
@@ -30400,7 +30400,7 @@
       ]
     }
   },
-  "settingEsphomeRealMacTitle": "Folosiți adresa MAC Wi-Fi reală",
+  "settingEsphomeRealMacTitle": "Folosirea adresei MAC Wi-Fi reale",
   "@settingEsphomeRealMacTitle": {
     "context": "Settings > ESPHome > Advanced settings",
     "description": "Setting label.",
@@ -30426,7 +30426,7 @@
       ]
     }
   },
-  "settingEsphomeMacOverrideTitle": "Falsificare adresă MAC Wi-Fi",
+  "settingEsphomeMacOverrideTitle": "Falsificarea adresei MAC Wi-Fi",
   "@settingEsphomeMacOverrideTitle": {
     "context": "Settings > ESPHome > Advanced settings",
     "description": "Setting label.",
@@ -30542,7 +30542,7 @@
       ]
     }
   },
-  "settingAnnouncementsEnabledTitle": "Activați anunțurile",
+  "settingAnnouncementsEnabledTitle": "Activarea anunțurilor",
   "@settingAnnouncementsEnabledTitle": {
     "context": "Settings > ESPHome > Announcements",
     "description": "Setting label.",
@@ -30802,7 +30802,7 @@
       ]
     }
   },
-  "settingBtproxyEnabledTitle": "Activați proxy-ul Bluetooth",
+  "settingBtproxyEnabledTitle": "Activarea proxy-ului Bluetooth",
   "@settingBtproxyEnabledTitle": {
     "context": "Settings > ESPHome > Bluetooth Proxy",
     "description": "Setting label.",
@@ -30880,7 +30880,7 @@
       ]
     }
   },
-  "settingBtproxyDeviceMacTitle": "Folosiți adresa MAC a dispozitivului pentru Bluetooth",
+  "settingBtproxyDeviceMacTitle": "Folosirea adresei MAC a dispozitivului pentru Bluetooth",
   "@settingBtproxyDeviceMacTitle": {
     "context": "Settings > ESPHome > Bluetooth Proxy",
     "description": "Setting label.",
@@ -30906,7 +30906,7 @@
       ]
     }
   },
-  "settingBtproxyConnectionsTitle": "Permiteți conexiuni la dispozitive",
+  "settingBtproxyConnectionsTitle": "Permiterea conexiunilor la dispozitive",
   "@settingBtproxyConnectionsTitle": {
     "context": "Settings > ESPHome > Bluetooth Proxy",
     "description": "Setting label.",
@@ -30958,7 +30958,7 @@
       ]
     }
   },
-  "settingBtproxyNearbySortTitle": "Sortați după",
+  "settingBtproxyNearbySortTitle": "Sortare după",
   "@settingBtproxyNearbySortTitle": {
     "context": "Settings > ESPHome > Bluetooth Proxy",
     "description": "Setting label.",
@@ -31661,7 +31661,7 @@
       }
     }
   },
-  "settingLocationEnabledTitle": "Raportare locație",
+  "settingLocationEnabledTitle": "Raportarea locației",
   "@settingLocationEnabledTitle": {
     "context": "Settings > ESPHome > GPS Sensor",
     "description": "Setting label.",
@@ -32234,7 +32234,7 @@
       ]
     }
   },
-  "settingEsphomeEnabledTitle": "Activați ESPHome",
+  "settingEsphomeEnabledTitle": "Activarea ESPHome",
   "@settingEsphomeEnabledTitle": {
     "context": "Settings > ESPHome",
     "description": "Setting label.",
@@ -32260,7 +32260,7 @@
       ]
     }
   },
-  "settingEsphomeEntitiesTitle": "Expuneți entitățile chioșcului",
+  "settingEsphomeEntitiesTitle": "Expunerea entităților chioșcului",
   "@settingEsphomeEntitiesTitle": {
     "context": "Settings > ESPHome",
     "description": "Setting label.",
@@ -32740,7 +32740,7 @@
       ]
     }
   },
-  "settingHandGestureHoldSecondsDescription": "Mențineți același gest cu degetele atât timp înainte ca acțiunea să ruleze. Măriți valoarea pentru a reduce declanșările accidentale.",
+  "settingHandGestureHoldSecondsDescription": "Cât timp trebuie menținut același gest cu degetele înainte ca acțiunea să ruleze. Măriți valoarea pentru a reduce declanșările accidentale.",
   "@settingHandGestureHoldSecondsDescription": {
     "context": "Settings > Gestures > Hand Gestures",
     "description": "Hand gesture hold setting or confirmation feedback.",
@@ -32875,7 +32875,7 @@
       ]
     }
   },
-  "settingGroundControlEnabledTitle": "Activați Ground Control",
+  "settingGroundControlEnabledTitle": "Activarea Ground Control",
   "@settingGroundControlEnabledTitle": {
     "context": "Settings > Ground Control",
     "description": "Translate the visible label or help. Keep Ground Control, Voice Match, Voice Satellite, Kiosk Satellite and Home Assistant unchanged.",
@@ -32888,7 +32888,7 @@
       ]
     }
   },
-  "settingGroundControlEnabledDescriptionVisionMatch": "Conectați chioșcul la Kiosk Satellite Ground Control, care rulează Voice Match și Vision Match pe un computer suficient de puternic.",
+  "settingGroundControlEnabledDescriptionVisionMatch": "Conectează chioșcul la Kiosk Satellite Ground Control, care rulează Voice Match și Vision Match pe un computer suficient de puternic.",
   "@settingGroundControlEnabledDescriptionVisionMatch": {
     "context": "Settings > Ground Control",
     "description": "Translate the visible label or help. Keep Ground Control, Voice Match, Voice Satellite, Kiosk Satellite and Home Assistant unchanged. Vision Match is the feature's name, so it stays as it is.",
@@ -33096,7 +33096,7 @@
       ]
     }
   },
-  "settingVisionMatchEnableTitle": "Activați Vision Match",
+  "settingVisionMatchEnableTitle": "Activarea funcției Vision Match",
   "@settingVisionMatchEnableTitle": {
     "context": "Settings > Ground Control > Vision Match",
     "description": "Translate the visible label or help. Keep Ground Control, Voice Match, Voice Satellite, Kiosk Satellite and Home Assistant unchanged. Vision Match is the feature's name, so it stays as it is.",
@@ -33109,7 +33109,7 @@
       ]
     }
   },
-  "settingVisionMatchFaceDetectionTitle": "Activați detectarea fețelor",
+  "settingVisionMatchFaceDetectionTitle": "Activarea detectării fețelor",
   "@settingVisionMatchFaceDetectionTitle": {
     "context": "Settings > Ground Control > Vision Match",
     "description": "Translate the visible label or help. Keep Ground Control, Voice Match, Voice Satellite, Kiosk Satellite and Home Assistant unchanged. Vision Match is the feature's name, so it stays as it is.",
@@ -33122,7 +33122,7 @@
       ]
     }
   },
-  "settingVisionMatchHandGesturesTitle": "Activați gesturile cu mâna",
+  "settingVisionMatchHandGesturesTitle": "Activarea gesturilor cu mâna",
   "@settingVisionMatchHandGesturesTitle": {
     "context": "Settings > Ground Control > Vision Match",
     "description": "Translate the visible label or help. Keep Ground Control, Voice Match, Voice Satellite, Kiosk Satellite and Home Assistant unchanged. Vision Match is the feature's name, so it stays as it is.",
@@ -33187,7 +33187,7 @@
       ]
     }
   },
-  "settingVisionMatchFaceRecognitionTitle": "Activați recunoașterea facială",
+  "settingVisionMatchFaceRecognitionTitle": "Activarea recunoașterii faciale",
   "@settingVisionMatchFaceRecognitionTitle": {
     "context": "Settings > Ground Control > Vision Match",
     "description": "Translate the visible label or help. Keep Ground Control, Voice Match, Voice Satellite, Kiosk Satellite and Home Assistant unchanged. Vision Match is the feature's name, so it stays as it is.",
@@ -33200,7 +33200,7 @@
       ]
     }
   },
-  "settingVisionMatchFaceRecognitionDescriptionGroundControl": "Recunoaște cine privește chioșcul și afișează persoana în senzorul „Față”. Necesită detectarea fețelor pe Ground Control.",
+  "settingVisionMatchFaceRecognitionDescriptionGroundControl": "Recunoaște cine privește chioșcul și afișează persoana în senzorul „Face”. Necesită detectarea fețelor pe Ground Control.",
   "@settingVisionMatchFaceRecognitionDescriptionGroundControl": {
     "context": "Settings > Ground Control > Vision Match",
     "description": "Translate the visible label or help. Keep Ground Control, Voice Match, Voice Satellite, Kiosk Satellite and Home Assistant unchanged. Vision Match is the feature's name, so it stays as it is. Face is the name of a sensor in Home Assistant.",
@@ -33488,7 +33488,7 @@
       ]
     }
   },
-  "settingVisionMatchShowArrivalsTitle": "Afișați sosirile",
+  "settingVisionMatchShowArrivalsTitle": "Afișarea sosirilor",
   "@settingVisionMatchShowArrivalsTitle": {
     "context": "Settings > Ground Control > Vision Match",
     "description": "Setting label. Keep Ground Control, Face Recognition, Vision Match, Voice Match, Kiosk Satellite and Home Assistant unchanged.",
@@ -33514,7 +33514,7 @@
       ]
     }
   },
-  "settingVisionMatchShowActionsTitle": "Afișați acțiunile declanșate de fețe",
+  "settingVisionMatchShowActionsTitle": "Afișarea acțiunilor declanșate de fețe",
   "@settingVisionMatchShowActionsTitle": {
     "context": "Settings > Ground Control > Vision Match",
     "description": "Setting label. Keep Ground Control, Face Recognition, Vision Match, Voice Match, Kiosk Satellite and Home Assistant unchanged.",
@@ -33629,7 +33629,7 @@
       ]
     }
   },
-  "settingVisionMatchPresenceSensorsDescription": "Adaugă senzorii „Prezență” și „Privește chioșcul” în Home Assistant. Camera rămâne pornită, iar fețele sunt verificate ori de câte ori ceva se mișcă, chiar și cu ecranul oprit.",
+  "settingVisionMatchPresenceSensorsDescription": "Adaugă senzorii „Presence” și „Looking at the kiosk” în Home Assistant. Camera rămâne pornită, iar fețele sunt verificate ori de câte ori ceva se mișcă, chiar și cu ecranul oprit.",
   "@settingVisionMatchPresenceSensorsDescription": {
     "context": "Settings > Ground Control > Vision Match",
     "description": "Setting help. Presence and Looking at the kiosk are the names of the sensors in Home Assistant: keep them in English. Keep Ground Control, Vision Match, Face Recognition, Kiosk Satellite and Home Assistant unchanged.",
@@ -34864,7 +34864,7 @@
       ]
     }
   },
-  "settingHaAutoLoginDescription": "Conectează tabloul de bord cu tokenul de acces de mai sus în loc să afișeze pagina de conectare Home Assistant.",
+  "settingHaAutoLoginDescription": "Se autentifică în tabloul de bord cu tokenul de acces de mai sus, în loc să afișeze pagina de conectare Home Assistant.",
   "@settingHaAutoLoginDescription": {
     "context": "Settings:Home Assistant Setup",
     "description": "Help below the setting.",
@@ -35117,7 +35117,7 @@
       ]
     }
   },
-  "settingHaThemeDescription": "Luminoasă sau întunecată pentru tabloul de bord Home Assistant, setată și din entitatea „Temă” din Home Assistant. „Automat” urmează setările de mai jos.",
+  "settingHaThemeDescription": "Luminoasă sau întunecată pentru tabloul de bord Home Assistant, setată și din entitatea „Theme” din Home Assistant. „Automat” urmează setările de mai jos.",
   "@settingHaThemeDescription": {
     "context": "Settings:Home Assistant Setup:Theme",
     "description": "Help below the setting.",
@@ -35234,7 +35234,7 @@
       ]
     }
   },
-  "settingThemeAutoAppTitle": "Comutarea și a temei aplicației",
+  "settingThemeAutoAppTitle": "Comutarea temei aplicației",
   "@settingThemeAutoAppTitle": {
     "context": "Settings:Home Assistant Setup:Theme",
     "description": "Setting label.",
@@ -36039,7 +36039,7 @@
       ]
     }
   },
-  "settingIntercomEnabledTitle": "Activați interfonul",
+  "settingIntercomEnabledTitle": "Activarea interfonului",
   "@settingIntercomEnabledTitle": {
     "context": "Settings > Intercom",
     "description": "Setting label.",
@@ -36117,7 +36117,7 @@
       ]
     }
   },
-  "intercomAdminHelp": "Chioșcurile se găsesc și comunică între ele prin aceasta. Activați „Gestionare la distanță” și „Găsiți alte chioșcuri” în secțiunea Dispozitiv, apoi reveniți.",
+  "intercomAdminHelp": "Chioșcurile se găsesc și comunică între ele prin aceasta. Activați „Gestionare la distanță” și „Găsirea altor chioșcuri” în secțiunea Dispozitiv, apoi reveniți.",
   "@intercomAdminHelp": {
     "context": "Settings > Intercom",
     "description": "Label or guidance in this section.",
@@ -36290,7 +36290,7 @@
       ]
     }
   },
-  "intercomRosterDeviceHelp": "Chioșcurile cu „Gestionare la distanță” și „Găsiți alte chioșcuri” activate apar aici.",
+  "intercomRosterDeviceHelp": "Chioșcurile cu „Gestionare la distanță” și „Găsirea altor chioșcuri” activate apar aici.",
   "@intercomRosterDeviceHelp": {
     "context": "Settings > Intercom > Kiosks",
     "description": "Label or guidance in this section.",
@@ -36310,7 +36310,7 @@
       ]
     }
   },
-  "intercomRosterRemoteHelp": "Chioșcurile apar prin descoperirea în rețea sau prin apartenența salvată la flotă. „Gestionare la distanță” și „Găsiți alte chioșcuri” trebuie să fie activate.",
+  "intercomRosterRemoteHelp": "Chioșcurile apar prin descoperirea în rețea sau prin apartenența salvată la flotă. „Gestionare la distanță” și „Găsirea altor chioșcuri” trebuie să fie activate.",
   "@intercomRosterRemoteHelp": {
     "context": "Settings > Intercom > Kiosks",
     "description": "Label or guidance in this section.",
@@ -39188,7 +39188,7 @@
       ]
     }
   },
-  "settingLockdownAllowVoiceTitle": "Permiterea Voice Satellite",
+  "settingLockdownAllowVoiceTitle": "Permiterea funcției Voice Satellite",
   "@settingLockdownAllowVoiceTitle": {
     "context": "Lockdown Mode > Allow Voice Satellite",
     "description": "Setting label: the wake word keeps working while the screen is locked. Voice Satellite is a name: keep it unchanged.",
@@ -39238,7 +39238,7 @@
       ]
     }
   },
-  "lockdownExplanation": "Modul de blocare face tabloul de bord neinteractiv, activează toate protecțiile modului chioșc fără a vă modifica setările modului chioșc și dezactivează detectarea cuvântului de activare cât timp este activ. Cu „Protecția interfeței de sistem” activată (mai sus), sunt blocate și panoul de notificări și aplicațiile recente. Home Assistant primește prin ESPHome un comutator „Modul de blocare”.",
+  "lockdownExplanation": "Modul de blocare face tabloul de bord neinteractiv, activează toate protecțiile modului chioșc fără a vă modifica setările modului chioșc și dezactivează detectarea cuvântului de activare cât timp este activ. Cu „Protecția interfeței de sistem” activată (mai sus), sunt blocate și panoul de notificări și aplicațiile recente. Home Assistant primește prin ESPHome un comutator „Lockdown mode”.",
   "@lockdownExplanation": {
     "context": "Lockdown Mode",
     "description": "Explanation below the permission group.",
@@ -39610,7 +39610,7 @@
       ]
     }
   },
-  "settingSendspinPlayerSizeDescription": "„Compact” este o fereastră de redare mică și discretă. „Mare” adaugă butoane pentru anterior, redare/pauză și următor, dimensionate pentru atingere, care controlează întregul grup de redare.",
+  "settingSendspinPlayerSizeDescription": "„Compact” este o fereastră de redare mică și discretă. „Mare, cu comenzi” adaugă butoane pentru anterior, redare/pauză și următor, dimensionate pentru atingere, care controlează întregul grup de redare.",
   "@settingSendspinPlayerSizeDescription": {
     "context": "Settings > Media Player > Floating Player",
     "description": "Help below this setting.",
@@ -39870,7 +39870,7 @@
       ]
     }
   },
-  "settingSendspinVolumeKeyStepDescription": "Cât de mult schimbă o apăsare a unui buton de volum volumul playerului.",
+  "settingSendspinVolumeKeyStepDescription": "Cât de mult modifică volumul playerului o apăsare a unui buton de volum.",
   "@settingSendspinVolumeKeyStepDescription": {
     "context": "Settings > Media Player",
     "description": "Help below this setting.",
@@ -40697,7 +40697,7 @@
       ]
     }
   },
-  "settingSendspinFullscreenOnPlayTitle": "Deschiderea „Redare în curs” când începe muzica",
+  "settingSendspinFullscreenOnPlayTitle": "Deschiderea vizualizării „Redare în curs” când începe muzica",
   "@settingSendspinFullscreenOnPlayTitle": {
     "context": "Settings > Media Player > Now Playing > User Interface",
     "description": "Setting label.",
@@ -40723,7 +40723,7 @@
       ]
     }
   },
-  "settingSendspinFullscreenMotionTitle": "Închiderea „Redare în curs” la mișcare",
+  "settingSendspinFullscreenMotionTitle": "Închiderea vizualizării „Redare în curs” la mișcare",
   "@settingSendspinFullscreenMotionTitle": {
     "context": "Settings > Media Player > Now Playing > User Interface",
     "description": "Setting label.",
@@ -40762,7 +40762,7 @@
       ]
     }
   },
-  "settingSendspinFullscreenReturnDescription": "Vizualizarea tabloului de bord afișată după închiderea „Redare în curs”. „Implicit” urmează setarea „Revenire la vizualizarea principală a tabloului de bord”.",
+  "settingSendspinFullscreenReturnDescription": "Vizualizarea tabloului de bord afișată după închiderea vizualizării „Redare în curs”. „Implicit” urmează setarea „Revenire la vizualizarea principală a tabloului de bord”.",
   "@settingSendspinFullscreenReturnDescription": {
     "context": "Settings > Media Player > Now Playing > User Interface",
     "description": "Help below this setting.",
@@ -40814,7 +40814,7 @@
       ]
     }
   },
-  "settingSendspinFullscreenReturnViewDescription": "Vizualizarea afișată după închiderea „Redare în curs”.",
+  "settingSendspinFullscreenReturnViewDescription": "Vizualizarea afișată după închiderea vizualizării „Redare în curs”.",
   "@settingSendspinFullscreenReturnViewDescription": {
     "context": "Settings > Media Player > Now Playing > User Interface",
     "description": "Help below this setting.",
@@ -41847,7 +41847,7 @@
       ]
     }
   },
-  "mediaSonosPickRoom": "Alegeți o încăpere în „Sursa playerului”, Sonos.",
+  "mediaSonosPickRoom": "Alegeți o încăpere în „Sursa playerului” > Sonos.",
   "@mediaSonosPickRoom": {
     "context": "Settings > Media Player > Sonos > Speakers",
     "description": "Label or guidance in this section.",
@@ -42945,7 +42945,7 @@
       ]
     }
   },
-  "settingNavCompassAnimationDescription": "Micșorare pentru a arăta vizualizările din jur sau glisare directă.",
+  "settingNavCompassAnimationDescription": "Micșorează pentru a arăta vizualizările din jur sau glisează direct.",
   "@settingNavCompassAnimationDescription": {
     "context": "Settings:Navigation",
     "description": "Help below the setting.",
@@ -47715,7 +47715,7 @@
       ]
     }
   },
-  "screenAudioCurveHint": "Trageți un punct sau atingeți-l pentru a tasta valori exacte. Lumina „Ecran” din Home Assistant mută punctul de sus, iar curba îl urmează.",
+  "screenAudioCurveHint": "Trageți un punct sau atingeți-l pentru a tasta valori exacte. Lumina „Screen” din Home Assistant mută punctul de sus, iar curba îl urmează.",
   "@screenAudioCurveHint": {
     "context": "Settings:Screen & Audio:Adaptive brightness",
     "description": "Help under the brightness curve chart. The Screen light is the kiosk's light entity in Home Assistant.",
@@ -51420,7 +51420,7 @@
       ]
     }
   },
-  "settingScreensaverClockNightHideWidgetsTitle": "Ascunderea widgeturilor și a „Dintr-o privire”",
+  "settingScreensaverClockNightHideWidgetsTitle": "Ascunderea widgeturilor și a entităților „Dintr-o privire”",
   "@settingScreensaverClockNightHideWidgetsTitle": {
     "context": "Settings:Screensaver:Clock screensaver",
     "description": "Setting label.",
@@ -53559,7 +53559,7 @@
       ]
     }
   },
-  "settingScreensaverGlanceNowPlayingTitle": "Afișare în „Redare în curs”",
+  "settingScreensaverGlanceNowPlayingTitle": "Afișare în vizualizarea „Redare în curs”",
   "@settingScreensaverGlanceNowPlayingTitle": {
     "context": "Settings > Screensaver > At a Glance",
     "description": "Setting label.",
@@ -58510,7 +58510,7 @@
       ]
     }
   },
-  "screensaverNowPlaying": "Afișarea „Redare în curs” lângă economizorul de ecran",
+  "screensaverNowPlaying": "Afișarea vizualizării „Redare în curs” lângă economizorul de ecran",
   "@screensaverNowPlaying": {
     "context": "Settings:Screensaver:Scheduled Screensavers",
     "description": "Label, status or guidance in this section.",
@@ -61676,7 +61676,7 @@
       ]
     }
   },
-  "voiceCompanionWaiting": "Se așteaptă o invitație. Pe chioșcul ale cărui sesiuni vocale trebuie afișate pe acest ecran, deschideți „Voice Satellite”, „Ecrane însoțitoare” și adăugați-l pe acesta.",
+  "voiceCompanionWaiting": "Se așteaptă o invitație. Pe chioșcul ale cărui sesiuni vocale trebuie afișate pe acest ecran, deschideți Voice Satellite > „Ecrane însoțitoare” și adăugați-l pe acesta.",
   "@voiceCompanionWaiting": {
     "context": "Settings > Voice Satellite > Companion screens",
     "description": "Translate the visible label or help. Keep Voice Satellite, Kiosk Satellite, Home Assistant, ESPHome, HACS and model names unchanged.",
@@ -62336,7 +62336,7 @@
       ]
     }
   },
-  "voiceMutedWarning": "Dezactivarea avertismentului pentru microfonul dezactivat",
+  "voiceMutedWarning": "Ascunderea avertismentului pentru microfonul dezactivat",
   "@voiceMutedWarning": {
     "context": "Settings > Voice Satellite",
     "description": "Label or help shown on the Voice Satellite main page.",
@@ -62712,7 +62712,7 @@
     "context": "Settings > Voice Satellite",
     "description": "Translate the visible label or help. Keep Voice Satellite, Kiosk Satellite, Home Assistant, ESPHome, HACS and model names unchanged."
   },
-  "voiceHaSelectsReloadHint": "Home Assistant nu a încărcat selectoarele „Asistent” și „Cuvânt de activare”. Reîncărcați intrarea ESPHome a acestui chioșc în Setări, Dispozitive și servicii. Funcționează și repornirea Home Assistant.",
+  "voiceHaSelectsReloadHint": "Home Assistant nu a încărcat selectoarele pentru asistent și cuvântul de activare. Reîncărcați intrarea ESPHome a acestui chioșc în Setări > Dispozitive și servicii. Funcționează și repornirea Home Assistant.",
   "@voiceHaSelectsReloadHint": {
     "context": "Settings > Voice Satellite",
     "description": "Translate the visible label or help. Keep Voice Satellite, Kiosk Satellite, Home Assistant, ESPHome, HACS and model names unchanged."
@@ -62757,7 +62757,7 @@
     "context": "Settings > Voice Satellite",
     "description": "Translate the visible label or help. Keep Voice Satellite, Kiosk Satellite, Home Assistant, ESPHome, HACS and model names unchanged."
   },
-  "settingVoiceEnabledTitle": "Activarea Voice Satellite",
+  "settingVoiceEnabledTitle": "Activarea funcției Voice Satellite",
   "@settingVoiceEnabledTitle": {
     "context": "Settings > Voice Satellite",
     "description": "Translate the visible label or help. Keep Voice Satellite, Kiosk Satellite, Home Assistant, ESPHome, HACS and model names unchanged."
@@ -62802,7 +62802,7 @@
     "context": "Voice Satellite migration wizard",
     "description": "Translate the visible label or help. Keep Voice Satellite, Kiosk Satellite, Home Assistant, ESPHome, HACS and model names unchanged."
   },
-  "voiceCheckHaBad": "Neconectat. Verificați „Configurarea Home Assistant”.",
+  "voiceCheckHaBad": "Neconectat. Verificați setările „Home Assistant”.",
   "@voiceCheckHaBad": {
     "context": "Voice Satellite migration wizard",
     "description": "Translate the visible label or help. Keep Voice Satellite, Kiosk Satellite, Home Assistant, ESPHome, HACS and model names unchanged."
@@ -63501,7 +63501,7 @@
       ]
     }
   },
-  "voiceValidate": "Validați mai întâi conexiunea în „Configurarea Home Assistant”.",
+  "voiceValidate": "Validați mai întâi conexiunea în setările „Home Assistant”.",
   "@voiceValidate": {
     "context": "Settings > Voice Satellite",
     "description": "Label or help shown on the Voice Satellite main page.",
@@ -64372,7 +64372,7 @@
       ]
     }
   },
-  "settingVoiceMatchEnabledTitle": "Activarea Voice Match",
+  "settingVoiceMatchEnabledTitle": "Activarea funcției Voice Match",
   "@settingVoiceMatchEnabledTitle": {
     "context": "Settings > Voice Satellite > Voice Match",
     "description": "Translate the visible label or help. Keep Voice Match, Voice Satellite, Kiosk Satellite, Home Assistant and ESPHome unchanged.",
@@ -64424,7 +64424,7 @@
       ]
     }
   },
-  "settingVoiceMatchSpeakerSensorDescription": "Adaugă un senzor „Vorbitor” acestui chioșc în Home Assistant, pentru automatizări și instrucțiuni pentru agent.",
+  "settingVoiceMatchSpeakerSensorDescription": "Adaugă un senzor „Speaker” acestui chioșc în Home Assistant, pentru automatizări și instrucțiuni pentru agent.",
   "@settingVoiceMatchSpeakerSensorDescription": {
     "context": "Settings > Voice Satellite > Voice Match",
     "description": "Translate the visible label or help. Keep Voice Match, Voice Satellite, Kiosk Satellite, Home Assistant and ESPHome unchanged.",
@@ -64463,7 +64463,7 @@
       ]
     }
   },
-  "voiceMatchOptionChime": "Redă sunetul de eroare",
+  "voiceMatchOptionChime": "Redă semnalul sonor de eroare",
   "@voiceMatchOptionChime": {
     "context": "Settings > Voice Satellite > Voice Match",
     "description": "Translate the visible label or help. Keep Voice Match, Voice Satellite, Kiosk Satellite, Home Assistant and ESPHome unchanged.",
@@ -64645,7 +64645,7 @@
       ]
     }
   },
-  "settingVoiceMatchTrimmingTitle": "Activarea Trimming",
+  "settingVoiceMatchTrimmingTitle": "Activarea funcției Trimming",
   "@settingVoiceMatchTrimmingTitle": {
     "context": "Settings > Voice Satellite > Ground Control Voice Match",
     "description": "Translate the visible label or help. Keep Recognition, Trimming, Isolation, Ground Control, Voice Match, Voice Satellite, Kiosk Satellite and Home Assistant unchanged.",
@@ -64671,7 +64671,7 @@
       ]
     }
   },
-  "settingVoiceMatchWakeWordAlignerTitle": "Activarea Wake Word Aligner",
+  "settingVoiceMatchWakeWordAlignerTitle": "Activarea funcției Wake Word Aligner",
   "@settingVoiceMatchWakeWordAlignerTitle": {
     "context": "Settings > Voice Satellite > Ground Control Voice Match",
     "description": "Translate the visible label or help. Keep Recognition, Trimming, Isolation, Wake Word Aligner, Ground Control, Voice Match, Voice Satellite, Kiosk Satellite and Home Assistant unchanged.",
@@ -64697,7 +64697,7 @@
       ]
     }
   },
-  "settingVoiceMatchIsolationTitle": "Activarea Isolation",
+  "settingVoiceMatchIsolationTitle": "Activarea funcției Isolation",
   "@settingVoiceMatchIsolationTitle": {
     "context": "Settings > Voice Satellite > Ground Control Voice Match",
     "description": "Translate the visible label or help. Keep Recognition, Trimming, Isolation, Ground Control, Voice Match, Voice Satellite, Kiosk Satellite and Home Assistant unchanged.",
@@ -68421,7 +68421,7 @@
       ]
     }
   },
-  "voiceTimersShareEmpty": "Nu s-au găsit alte chioșcuri. Activați „Gestionare la distanță” și „Găsiți alte chioșcuri” pe fiecare.",
+  "voiceTimersShareEmpty": "Nu s-au găsit alte chioșcuri. Activați „Gestionare la distanță” și „Găsirea altor chioșcuri” pe fiecare.",
   "@voiceTimersShareEmpty": {
     "context": "Settings > Voice Satellite > Timers > Share with",
     "description": "Shown in the Share with picker when no other kiosk is on the network list.",
